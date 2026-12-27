@@ -40,7 +40,12 @@ def main():
     for k in by_cat:
         by_cat[k].sort(key=lambda x: ({'up': 0, 'slow': 1, 'blocked': 2}.get(x['status'], 3),
                                       x.get('latency') or 99))
-    feat = [i for i in items if i.get('featured') and i.get('kind') != 'github'][:20]
+    feat = sorted(
+        [i for i in items if i.get('featured') and i.get('kind') != 'github'],
+        key=lambda x: (x.get('priority') or 999,
+                       0 if x['status'] == 'up' else 1,
+                       x.get('latency') or 99),
+    )[:20]
 
     gen = data.get('generated_at', '')
     try:
@@ -109,7 +114,8 @@ def main():
     for i, it in enumerate(feat, 1):
         host = it['url'].replace('https://', '').rstrip('/')
         lat = f"{it['latency']}s" if it.get('latency') else '—'
-        A(f"| {i} | **{esc(it['name'])}** | `{host}` | {esc(it['desc'])[:56]} | {STATUS_ICON.get(it['status'], '')} | {lat} |")
+        link = f'<a href="{it["url"]}" target="_blank" rel="noopener">{esc(it["name"])}</a>'
+        A(f"| {i} | **{link}** | `{host}` | {esc(it['desc'])[:56]} | {STATUS_ICON.get(it['status'], '')} | {lat} |")
     A('')
 
     for key in CAT_ORDER:
@@ -128,7 +134,8 @@ def main():
             desc = esc(it['desc'])[:60]
             if it.get('kind') == 'github':
                 desc = f"⭐ {it.get('stars', 0):,} · {desc}"[:64]
-            A(f"| {esc(it['name'])} | [{host}]({it['url']}) | {desc} | {STATUS_ICON.get(it['status'], '')} | {lat} |")
+            link = f'<a href="{it["url"]}" target="_blank" rel="noopener">{esc(host)}</a>'
+            A(f"| {esc(it['name'])} | {link} | {desc} | {STATUS_ICON.get(it['status'], '')} | {lat} |")
         A('')
 
     A('## 检测机制')

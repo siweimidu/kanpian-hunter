@@ -168,6 +168,9 @@
   /* ---------------- 排序 ---------------- */
   function sortItems(list) {
     return [...list].sort((a, b) => {
+      const pa = typeof a.priority === 'number' && a.priority ? a.priority : 999;
+      const pb = typeof b.priority === 'number' && b.priority ? b.priority : 999;
+      if (pa !== pb) return pa - pb;
       const fa = a.featured ? 0 : 1;
       const fb = b.featured ? 0 : 1;
       if (fa !== fb) return fa - fb;

@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-27T07:12:33Z",
- "total": 404,
+ "generated_at": "2026-12-27T08:04:08Z",
+ "total": 398,
  "categories": [
   {
    "key": "online",
@@ -320,6 +320,7 @@
    "checked_at": "2026-12-27T05:59:06Z",
    "free": true,
    "featured": true,
+   "priority": 12,
    "http_code": 200
   },
   {
@@ -338,6 +339,7 @@
    "checked_at": "2026-12-27T05:59:06Z",
    "free": true,
    "featured": true,
+   "priority": 13,
    "http_code": 200
   },
   {
@@ -388,6 +390,7 @@
    "checked_at": "2026-12-27T05:59:06Z",
    "free": true,
    "featured": true,
+   "priority": 14,
    "http_code": 200
   },
   {
@@ -441,6 +444,7 @@
    "checked_at": "2026-12-27T05:59:06Z",
    "free": true,
    "featured": true,
+   "priority": 11,
    "http_code": 200
   },
   {
@@ -639,6 +643,7 @@
    "checked_at": "2026-12-27T05:59:06Z",
    "free": true,
    "featured": true,
+   "priority": 10,
    "http_code": 200
   },
   {
@@ -2644,23 +2649,6 @@
    "http_code": 200
   },
   {
-   "id": "www.iq.com",
-   "name": "iQIYI",
-   "url": "https://www.iq.com",
-   "category": "anime",
-   "desc": "Watch Asian dramas shows movies animes Free online -…",
-   "tags": [
-    "磁力"
-   ],
-   "mirrors": [],
-   "status": "up",
-   "latency": 0.81,
-   "checked_at": "2026-12-27T05:59:06Z",
-   "free": true,
-   "featured": false,
-   "http_code": 200
-  },
-  {
    "id": "uzan.tv",
    "name": "有赞电视-免费提供最新最全影剧动漫的视频资料网站",
    "url": "https://uzan.tv",
@@ -2758,25 +2746,6 @@
    "free": true,
    "featured": false,
    "http_code": 403
-  },
-  {
-   "id": "dongmandaohang.sodanav.com",
-   "name": "动漫导航大全",
-   "url": "https://dongmandaohang.sodanav.com",
-   "category": "anime",
-   "desc": "免费动漫/番剧在线观看软件官方入口导航",
-   "tags": [
-    "动漫",
-    "二次元",
-    "免费"
-   ],
-   "mirrors": [],
-   "status": "up",
-   "latency": 0.85,
-   "checked_at": "2026-12-27T05:59:06Z",
-   "free": true,
-   "featured": false,
-   "http_code": 200
   },
   {
    "id": "dongmanhi.com",
@@ -3691,42 +3660,6 @@
    "http_code": 0
   },
   {
-   "id": "bbs.h5dm.org",
-   "name": "H5动漫资源论坛 有爱就有H5",
-   "url": "https://bbs.h5dm.org",
-   "category": "anime",
-   "desc": "Powered by Discuz!",
-   "tags": [
-    "动漫",
-    "二次元"
-   ],
-   "mirrors": [],
-   "status": "up",
-   "latency": 0.63,
-   "checked_at": "2026-12-27T05:59:06Z",
-   "free": true,
-   "featured": false,
-   "http_code": 200
-  },
-  {
-   "id": "cnc.dm5.com",
-   "name": "动漫屋_在线漫画_为看漫画的人而生",
-   "url": "https://cnc.dm5.com",
-   "category": "anime",
-   "desc": "动漫屋 在线漫画 为看漫画的人而生",
-   "tags": [
-    "动漫",
-    "二次元"
-   ],
-   "mirrors": [],
-   "status": "up",
-   "latency": 0.87,
-   "checked_at": "2026-12-27T05:59:06Z",
-   "free": true,
-   "featured": false,
-   "http_code": 200
-  },
-  {
    "id": "www.moexun.net",
    "name": "萌巡导航",
    "url": "https://www.moexun.net",
@@ -3904,21 +3837,6 @@
    "mirrors": [],
    "status": "up",
    "latency": 0.39,
-   "checked_at": "2026-12-27T05:59:06Z",
-   "free": true,
-   "featured": false,
-   "http_code": 200
-  },
-  {
-   "id": "www.anime-sharing.com",
-   "name": "Anime-Sharing Community",
-   "url": "https://www.anime-sharing.com",
-   "category": "anime",
-   "desc": "动漫番剧站点，打开即用",
-   "tags": [],
-   "mirrors": [],
-   "status": "up",
-   "latency": 0.75,
    "checked_at": "2026-12-27T05:59:06Z",
    "free": true,
    "featured": false,
@@ -4828,23 +4746,6 @@
    "http_code": 200
   },
   {
-   "id": "bbs.dyyjpro.com",
-   "name": "电影云集",
-   "url": "https://bbs.dyyjpro.com",
-   "category": "pansou",
-   "desc": "影视网盘资源分享社区",
-   "tags": [
-    "网盘"
-   ],
-   "mirrors": [],
-   "status": "up",
-   "latency": 0.6,
-   "checked_at": "2026-12-27T05:59:06Z",
-   "free": true,
-   "featured": false,
-   "http_code": 200
-  },
-  {
    "id": "www.feijipan.com",
    "name": "小飞机网盘",
    "url": "https://www.feijipan.com",
@@ -5076,7 +4977,8 @@
    "latency": 0.44,
    "checked_at": "2026-12-27T05:59:06Z",
    "free": true,
-   "featured": false,
+   "featured": true,
+   "priority": 2,
    "http_code": 403
   },
   {
@@ -5091,7 +4993,8 @@
    "latency": 0.29,
    "checked_at": "2026-12-27T05:59:06Z",
    "free": true,
-   "featured": false,
+   "featured": true,
+   "priority": 3,
    "http_code": 403
   },
   {
@@ -5106,7 +5009,8 @@
    "latency": 0.58,
    "checked_at": "2026-12-27T05:59:06Z",
    "free": true,
-   "featured": false,
+   "featured": true,
+   "priority": 4,
    "http_code": 403
   },
   {
@@ -5395,6 +5299,7 @@
    "checked_at": "2026-12-27T05:59:06Z",
    "free": true,
    "featured": true,
+   "priority": 0,
    "http_code": 200
   },
   {
@@ -5414,6 +5319,7 @@
    "checked_at": "2026-12-27T05:59:06Z",
    "free": true,
    "featured": true,
+   "priority": 0,
    "http_code": 200
   },
   {
@@ -5432,7 +5338,8 @@
    "latency": 6.14,
    "checked_at": "2026-12-27T13:30:00Z",
    "free": true,
-   "featured": true
+   "featured": true,
+   "priority": 1
   },
   {
    "id": "gh:youhunwl/tvapp",
@@ -7322,12 +7229,12 @@
   }
  ],
  "stats": {
-  "total": 404,
-  "up": 362,
+  "total": 398,
+  "up": 356,
   "slow": 8,
   "blocked": 26,
   "down": 8,
   "alive_rate": 98.0,
-  "median_latency": 0.54
+  "median_latency": 0.51
  }
 }

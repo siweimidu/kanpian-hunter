@@ -23,6 +23,7 @@
     "desc": "奈飞 Netflix 免费看，每天更新欧美日韩剧与最新韩国电影",
     "tags": ["Netflix", "韩剧", "美剧"],
     "latency": 6.14,
-    "status": "up"
+    "status": "up",
+    "priority": 1
   }
 ]

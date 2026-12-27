@@ -225,6 +225,7 @@ if os.path.exists(EXTRA_FILE):
                     'checked_at': '2026-12-27T13:30:00Z',
                     'free': True,
                     'featured': True,
+                    'priority': e.get('priority', 0),
                 })
     except Exception as exc:
         print('extra_sites.json skipped:', exc)
@@ -333,6 +334,24 @@ FEATURED_IDS = {
 }
 for it in items:
     if it['id'] in FEATURED_IDS:
+        it['featured'] = True
+
+# 人工置顶权重：数值越小越靠前（免费 / 无广告 / 加载快 / 用户点名优先）
+PRIORITY = {
+    'www.dmxq.fun': 1,      # 大米星球
+    'dongpian17.com': 2,    # 懂片AI
+    'baipiaozhe.ai': 3,     # 搜剧AI
+    'kanju.ai': 4,          # 看剧AI
+    'ddys.app': 10,
+    'kpkuang.one': 11,
+    'mtyy1.com': 12,
+    'nnyy.la': 13,
+    'hdmoli.me': 14,
+}
+for it in items:
+    p = PRIORITY.get(it['id'])
+    if p is not None:
+        it['priority'] = p
         it['featured'] = True
 
 # 继承上一轮的实测状态
