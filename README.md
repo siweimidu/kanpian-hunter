@@ -13,7 +13,7 @@
   📡 TVBox 接口 · IPTV 直播源 · 开源项目与采集源
 </p>
 
-<a href="https://yourname.github.io/awesome-zhuiju-pro/"><img src="https://img.shields.io/badge/网站-在线浏览-C96442?style=for-the-badge" alt="网站" /></a>
+<a href="https://siweimidu.github.io/awesome-zhuiju-pro/"><img src="https://img.shields.io/badge/网站-在线浏览-C96442?style=for-the-badge" alt="网站" /></a>
 <a href="data/resources.json"><img src="https://img.shields.io/badge/资源收录-393-3D3929?style=flat-square" alt="资源数" /></a>
 <img src="https://img.shields.io/badge/今日存活率-0%25-788C5D?style=flat-square" alt="存活率" />
 <a href="LICENSE"><img src="https://img.shields.io/badge/许可-MIT-6E6D68?style=flat-square" alt="许可" /></a>
