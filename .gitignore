@@ -1,0 +1,12 @@
+# 本地开发与截图产物
+_skills/
+_shots/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# 本地临时数据
+*.log
+.env
+.venv/

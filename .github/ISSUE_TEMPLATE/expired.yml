@@ -1,0 +1,44 @@
+name: 资源失效
+description: 报告一条打不开或被劫持的资源
+title: "[失效] "
+labels: ["expired"]
+body:
+  - type: input
+    id: domain
+    attributes:
+      label: 域名
+      description: 只填域名，不要带 https:// 和路径
+      placeholder: mtyy1.com
+    validations:
+      required: true
+  - type: dropdown
+    id: symptom
+    attributes:
+      label: 现象
+      options:
+        - 打不开 / 超时
+        - 被劫持到其他站（赌博 / 色情 / 广告页）
+        - 能打开但没有播放源
+        - 需要注册或充值才能看
+        - 域名已不解析
+    validations:
+      required: true
+  - type: dropdown
+    id: network
+    attributes:
+      label: 网络环境
+      options:
+        - 国内家宽
+        - 国内移动网络
+        - 海外
+        - 公司/学校网络（可能有防火墙）
+    validations:
+      required: true
+  - type: textarea
+    id: detail
+    attributes:
+      label: 补充说明
+      description: 截图、换镜像域名是否可用、具体报错，都写在这里
+      placeholder: 换 mtyy4.com 还能开，主域一直转圈
+    validations:
+      required: false

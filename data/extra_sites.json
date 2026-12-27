@@ -1,0 +1,18 @@
+[
+  {
+    "id": "app.liulian.ink",
+    "name": "流连 TV 应用商店",
+    "url": "https://app.liulian.ink",
+    "category": "app",
+    "desc": "影视 / 电视盒子 APK 分发站，按分类下安卓端播放器与影视壳",
+    "tags": ["APK", "电视盒子"]
+  },
+  {
+    "id": "freefilms.app",
+    "name": "FreeFilms",
+    "url": "https://freefilms.app",
+    "category": "official",
+    "desc": "免费电影与剧集流媒体，多语言界面，无需注册",
+    "tags": ["电影", "剧集", "免注册"]
+  }
+]

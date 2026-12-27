@@ -1,0 +1,48 @@
+name: Daily check
+
+on:
+  schedule:
+    # 每天 16:00 UTC = 次日 00:00 北京时间，一天只跑一次
+    - cron: '0 16 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-check
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Rebuild dataset
+        run: python scripts/build_data.py
+
+      - name: Probe every resource
+        run: python scripts/check.py
+
+      - name: Regenerate README
+        run: python scripts/gen_readme.py
+
+      - name: Commit results
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/resources.json docs/data.json README.md
+          if git diff --cached --quiet; then
+            echo "no changes"
+          else
+            git commit -m "chore(check): 每日可用性巡检 $(date -u +%Y-%m-%d)"
+            git push
+          fi
