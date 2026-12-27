@@ -204,6 +204,7 @@ if os.path.exists(csv_path):
 
 # ---------- 2. 手工补充：新收录 ----------
 EXTRA_FILE = os.path.join(WS, 'zhuiju-pro', 'data', 'extra_sites.json')
+EXTRA_IDS = set()
 if os.path.exists(EXTRA_FILE):
     try:
         with open(EXTRA_FILE, encoding='utf-8') as f:
@@ -212,6 +213,7 @@ if os.path.exists(EXTRA_FILE):
                 if dom in seen:
                     continue
                 seen.add(dom)
+                EXTRA_IDS.add(dom)
                 items.append({
                     'id': dom,
                     'name': e.get('name', dom),
@@ -356,6 +358,9 @@ for it in items:
 
 # 继承上一轮的实测状态
 for it in items:
+    # 人工维护的条目自带权威状态，不被历史巡检覆盖
+    if it['id'] in EXTRA_IDS:
+        continue
     p = PREV.get(it['id'])
     if p and p.get('checked_at'):
         for k in ('status', 'latency', 'checked_at', 'http_code', 'via_proxy'):

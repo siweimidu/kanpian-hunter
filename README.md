@@ -19,7 +19,7 @@
 <a href="LICENSE"><img src="https://img.shields.io/badge/许可-MIT-6E6D68?style=flat-square" alt="许可" /></a>
 <img src="https://img.shields.io/badge/检测-每天一次-C96442?style=flat-square" alt="检测" />
 
-<sub>最近一次全网检测：<strong>2026-12-27 16:08</strong>（北京时间）· 共 390 条可用资源</sub>
+<sub>最近一次全网检测：<strong>2026-12-27 16:10</strong>（北京时间）· 共 390 条可用资源</sub>
 
 </div>
 
@@ -66,7 +66,7 @@
 
 | # | 站点 | 域名 | 说明 | 状态 | 响应 |
 |---:|---|---|---|---|---|
-| 1 | **<a href="https://www.dmxq.fun" target="_blank" rel="noopener">大米星球</a>** | `www.dmxq.fun` | 奈飞 Netflix 免费看，每天更新欧美日韩剧与最新韩国电影 | 🟢 | 6.14s |
+| 1 | **<a href="https://www.dmxq.fun" target="_blank" rel="noopener">大米星球</a>** | `www.dmxq.fun` | 奈飞 Netflix 免费看，每天更新欧美日韩剧与最新韩国电影 | 🟡 | 6.14s |
 | 2 | **<a href="https://dongpian17.com" target="_blank" rel="noopener">懂片AI</a>** | `dongpian17.com` | AI 找片 + 片单 + 播放三合一 | 🟠 | 0.44s |
 | 3 | **<a href="https://baipiaozhe.ai" target="_blank" rel="noopener">搜剧AI</a>** | `baipiaozhe.ai` | 用一句话描述剧情来搜片，找不到片名时特别好用 | 🟠 | 0.29s |
 | 4 | **<a href="https://kanju.ai" target="_blank" rel="noopener">看剧AI</a>** | `kanju.ai` | AI 找剧，输入剧情描述返回片名与可播来源 | 🟠 | 0.58s |
@@ -76,16 +76,16 @@
 | 8 | **<a href="https://nnyy.la" target="_blank" rel="noopener">努努影院</a>** | `nnyy.la` | 免费在线影院，高清影视无广告观看 | 🟢 | 0.56s |
 | 9 | **<a href="https://hdmoli.me" target="_blank" rel="noopener">HDmoli</a>** | `hdmoli.me` | 高清电影天堂 | 🟢 | 1.35s |
 | 10 | **<a href="https://waijumi.xyz" target="_blank" rel="noopener">外剧迷</a>** | `waijumi.xyz` | 高品质追剧随时看 每日更新最新美剧韩剧日剧 | 🟢 | 0.07s |
-| 11 | **<a href="https://freefilms.app" target="_blank" rel="noopener">FreeFilms</a>** | `freefilms.app` | 免费电影与剧集流媒体，多语言界面，无需注册 | 🟢 | 0.08s |
-| 12 | **<a href="https://www.ppnix.com" target="_blank" rel="noopener">PPnix</a>** | `www.ppnix.com` | 在线观看电影与电视剧，界面简洁 | 🟢 | 0.16s |
-| 13 | **<a href="https://www.flixflop.com" target="_blank" rel="noopener">飞流视频</a>** | `www.flixflop.com` | 海量、优质、高清视频免费在线观看 | 🟢 | 0.17s |
-| 14 | **<a href="https://www.nbyy.cc" target="_blank" rel="noopener">泥巴影院</a>** | `www.nbyy.cc` | 欧美片与华语剧双线，播放器支持倍速与投屏 | 🟢 | 0.19s |
-| 15 | **<a href="https://www.netflixgc.com" target="_blank" rel="noopener">奈飞工厂</a>** | `www.netflixgc.com` | 专做 Netflix 片单，自带中文字幕，新剧上线当天可看 | 🟢 | 0.21s |
-| 16 | **<a href="https://netmirror.ltd" target="_blank" rel="noopener">NetMirror</a>** | `netmirror.ltd` | Watch Free Movies & TV Series in HD (Official) | 🟢 | 0.27s |
-| 17 | **<a href="https://reelix.ac" target="_blank" rel="noopener">Reelix</a>** | `reelix.ac` | 电影 + 剧集 + 动漫一站式，多语言界面，字幕质量不错 | 🟢 | 0.3s |
-| 18 | **<a href="https://app.liulian.ink" target="_blank" rel="noopener">流连 TV 应用商店</a>** | `app.liulian.ink` | 影视 / 电视盒子 APK 分发站，按分类下安卓端播放器与影视壳 | 🟢 | 0.3s |
-| 19 | **<a href="https://www.libvio.cam" target="_blank" rel="noopener">LIBVIO</a>** | `www.libvio.cam` | 蓝光/4K 资源站，画质档位分得细；主域 libvio.lat，另有 .app/.pw 入口 | 🟢 | 0.33s |
-| 20 | **<a href="https://www.ysxq.cc" target="_blank" rel="noopener">播剧网</a>** | `www.ysxq.cc` | 电视剧与短剧为主，更新密度高，首页 1.5 秒内打开 | 🟢 | 0.42s |
+| 11 | **<a href="https://www.ppnix.com" target="_blank" rel="noopener">PPnix</a>** | `www.ppnix.com` | 在线观看电影与电视剧，界面简洁 | 🟢 | 0.16s |
+| 12 | **<a href="https://www.flixflop.com" target="_blank" rel="noopener">飞流视频</a>** | `www.flixflop.com` | 海量、优质、高清视频免费在线观看 | 🟢 | 0.17s |
+| 13 | **<a href="https://www.nbyy.cc" target="_blank" rel="noopener">泥巴影院</a>** | `www.nbyy.cc` | 欧美片与华语剧双线，播放器支持倍速与投屏 | 🟢 | 0.19s |
+| 14 | **<a href="https://www.netflixgc.com" target="_blank" rel="noopener">奈飞工厂</a>** | `www.netflixgc.com` | 专做 Netflix 片单，自带中文字幕，新剧上线当天可看 | 🟢 | 0.21s |
+| 15 | **<a href="https://netmirror.ltd" target="_blank" rel="noopener">NetMirror</a>** | `netmirror.ltd` | Watch Free Movies & TV Series in HD (Official) | 🟢 | 0.27s |
+| 16 | **<a href="https://reelix.ac" target="_blank" rel="noopener">Reelix</a>** | `reelix.ac` | 电影 + 剧集 + 动漫一站式，多语言界面，字幕质量不错 | 🟢 | 0.3s |
+| 17 | **<a href="https://www.libvio.cam" target="_blank" rel="noopener">LIBVIO</a>** | `www.libvio.cam` | 蓝光/4K 资源站，画质档位分得细；主域 libvio.lat，另有 .app/.pw 入口 | 🟢 | 0.33s |
+| 18 | **<a href="https://www.ysxq.cc" target="_blank" rel="noopener">播剧网</a>** | `www.ysxq.cc` | 电视剧与短剧为主，更新密度高，首页 1.5 秒内打开 | 🟢 | 0.42s |
+| 19 | **<a href="https://didahd.xyz" target="_blank" rel="noopener">嘀嗒影视</a>** | `didahd.xyz` | 追剧神器 | 🟢 | 0.5s |
+| 20 | **<a href="https://kankanya.pro" target="_blank" rel="noopener">看电影呀</a>** | `kankanya.pro` | 影视在线站，首页带人机验证，通过后直接搜片 | 🟢 | 0.63s |
 
 ## 在线观影
 
@@ -176,9 +176,9 @@
 | 金牌影院_免费在线播放_高清全集_电影网站_在线 | <a href="https://vv3nwjk.com" target="_blank" rel="noopener">vv3nwjk.com</a> | 金牌影院 免费在线播放 高清全集 电影网站 在线视频 | 🟢 | 2.01s |
 | 极光影视_免费在线播放_高清全集_电影网站_在线 | <a href="https://hellociqryx6e.com" target="_blank" rel="noopener">hellociqryx6e.com</a> | 极光影视 免费在线播放 高清全集 电影网站 在线视频 | 🟢 | 2.4s |
 | 发现TV | <a href="https://faxiantv.cc" target="_blank" rel="noopener">faxiantv.cc</a> | 免费在线影视搜索与观看平台 | 🟢 | 2.55s |
-| 大米星球 | <a href="https://www.dmxq.fun" target="_blank" rel="noopener">www.dmxq.fun</a> | 奈飞 Netflix 免费看，每天更新欧美日韩剧与最新韩国电影 | 🟢 | 6.14s |
 | 爱电影_免费在线播放_高清全集_电影网站_在线视 | <a href="https://kuhh4jo.com" target="_blank" rel="noopener">kuhh4jo.com</a> | 爱电影 免费在线播放 高清全集 电影网站 在线视频 | 🟡 | 3.2s |
 | 界影视_免费在线播放_高清全集_电影网站_在线视 | <a href="https://www.hkybqufgh.com" target="_blank" rel="noopener">www.hkybqufgh.com</a> | 界影视 免费在线播放 高清全集 电影网站 在线视频 | 🟡 | 4.75s |
+| 大米星球 | <a href="https://www.dmxq.fun" target="_blank" rel="noopener">www.dmxq.fun</a> | 奈飞 Netflix 免费看，每天更新欧美日韩剧与最新韩国电影 | 🟡 | 6.14s |
 | 1234影视 | <a href="https://1234yy.cc" target="_blank" rel="noopener">1234yy.cc</a> | 综合影视站，首页有反爬守卫，浏览器直接开即可 | 🟡 | 9.15s |
 | VidHub | <a href="https://vidhub3.top" target="_blank" rel="noopener">vidhub3.top</a> | 影视聚合站，带 Cloudflare 验证，浏览器点一下即进 | 🟠 | 0.06s |
 | Movieffm電影線上看 | <a href="https://www.mvffm.net" target="_blank" rel="noopener">www.mvffm.net</a> | 首頁 | 🟠 | 0.07s |
@@ -202,7 +202,6 @@
 
 | 站点 | 链接 | 说明 | 状态 | 响应 |
 |---|---|---|---|---|
-| FreeFilms | <a href="https://freefilms.app" target="_blank" rel="noopener">freefilms.app</a> | 免费电影与剧集流媒体，多语言界面，无需注册 | 🟢 | 0.08s |
 | Marquee Club | <a href="https://www.free-moviess.xyz" target="_blank" rel="noopener">www.free-moviess.xyz</a> | 正版免费站点 | 🟢 | 0.1s |
 | ODC 影视 | <a href="https://www.ondemandchina.com" target="_blank" rel="noopener">www.ondemandchina.com</a> | ODC影视 OnDemandChina - 在线视频网站 - 海外正版高清在线观看 | 🟢 | 0.11s |
 | Fawesome TV | <a href="https://fawesome.tv" target="_blank" rel="noopener">fawesome.tv</a> | Watch Free Movies & TV Shows Online Free Streaming… | 🟢 | 0.12s |
@@ -215,6 +214,7 @@
 | Internet Archive: Digita | <a href="https://archive.org" target="_blank" rel="noopener">archive.org</a> | l Library of Free & Borrowable Texts, Movies, Music &… | 🟢 | 0.49s |
 | Filmzie | <a href="https://filmzie.com" target="_blank" rel="noopener">filmzie.com</a> | quality movie & TV shows free streaming. | 🟢 | 0.79s |
 | efilm.online | <a href="https://efilm.online" target="_blank" rel="noopener">efilm.online</a> | 正版免费站点 | 🟢 | 1.07s |
+| FreeFilms | <a href="https://freefilms.app" target="_blank" rel="noopener">freefilms.app</a> | 免费电影与剧集流媒体，多语言界面，无需注册 | 🟢 | — |
 
 ## 动漫番剧
 
@@ -412,7 +412,7 @@
 
 | 站点 | 链接 | 说明 | 状态 | 响应 |
 |---|---|---|---|---|
-| 流连 TV 应用商店 | <a href="https://app.liulian.ink" target="_blank" rel="noopener">app.liulian.ink</a> | 影视 / 电视盒子 APK 分发站，按分类下安卓端播放器与影视壳 | 🟢 | 0.3s |
+| 流连 TV 应用商店 | <a href="https://app.liulian.ink" target="_blank" rel="noopener">app.liulian.ink</a> | 影视 / 电视盒子 APK 分发站，按分类下安卓端播放器与影视壳 | 🟢 | — |
 
 ## 盒子接口
 

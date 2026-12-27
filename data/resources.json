@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T08:08:15Z",
+ "generated_at": "2026-12-27T08:10:33Z",
  "total": 398,
  "categories": [
   {
@@ -5295,12 +5295,11 @@
    ],
    "mirrors": [],
    "status": "up",
-   "latency": 0.3,
-   "checked_at": "2026-12-27T05:59:06Z",
+   "latency": null,
+   "checked_at": "2026-12-27T13:30:00Z",
    "free": true,
    "featured": true,
-   "priority": 0,
-   "http_code": 200
+   "priority": 0
   },
   {
    "id": "freefilms.app",
@@ -5315,12 +5314,11 @@
    ],
    "mirrors": [],
    "status": "up",
-   "latency": 0.08,
-   "checked_at": "2026-12-27T05:59:06Z",
+   "latency": null,
+   "checked_at": "2026-12-27T13:30:00Z",
    "free": true,
    "featured": true,
-   "priority": 0,
-   "http_code": 200
+   "priority": 0
   },
   {
    "id": "www.dmxq.fun",
@@ -5334,7 +5332,7 @@
     "美剧"
    ],
    "mirrors": [],
-   "status": "up",
+   "status": "slow",
    "latency": 6.14,
    "checked_at": "2026-12-27T13:30:00Z",
    "free": true,
@@ -7230,11 +7228,11 @@
  ],
  "stats": {
   "total": 398,
-  "up": 356,
-  "slow": 8,
+  "up": 355,
+  "slow": 9,
   "blocked": 26,
   "down": 8,
   "alive_rate": 98.0,
-  "median_latency": 0.51
+  "median_latency": 0.53
  }
 }
