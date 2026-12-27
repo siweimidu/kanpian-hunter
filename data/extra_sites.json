@@ -5,7 +5,10 @@
     "url": "https://app.liulian.ink",
     "category": "app",
     "desc": "影视 / 电视盒子 APK 分发站，按分类下安卓端播放器与影视壳",
-    "tags": ["APK", "电视盒子"]
+    "tags": [
+      "APK",
+      "电视盒子"
+    ]
   },
   {
     "id": "freefilms.app",
@@ -13,7 +16,11 @@
     "url": "https://freefilms.app",
     "category": "official",
     "desc": "免费电影与剧集流媒体，多语言界面，无需注册",
-    "tags": ["电影", "剧集", "免注册"]
+    "tags": [
+      "电影",
+      "剧集",
+      "免注册"
+    ]
   },
   {
     "id": "www.dmxq.fun",
@@ -21,9 +28,13 @@
     "url": "https://www.dmxq.fun",
     "category": "online",
     "desc": "奈飞 Netflix 免费看，每天更新欧美日韩剧与最新韩国电影",
-    "tags": ["Netflix", "韩剧", "美剧"],
+    "tags": [
+      "Netflix",
+      "韩剧",
+      "美剧"
+    ],
     "latency": 6.14,
-    "status": "up",
+    "status": "slow",
     "priority": 1
   }
 ]

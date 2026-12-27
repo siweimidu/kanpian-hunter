@@ -19,7 +19,7 @@
 <a href="LICENSE"><img src="https://img.shields.io/badge/许可-MIT-6E6D68?style=flat-square" alt="许可" /></a>
 <img src="https://img.shields.io/badge/检测-每天一次-C96442?style=flat-square" alt="检测" />
 
-<sub>最近一次全网检测：<strong>2026-12-27 16:04</strong>（北京时间）· 共 390 条可用资源</sub>
+<sub>最近一次全网检测：<strong>2026-12-27 16:08</strong>（北京时间）· 共 390 条可用资源</sub>
 
 </div>
 

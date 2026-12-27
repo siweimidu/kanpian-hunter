@@ -41,7 +41,7 @@
   };
 
   const STATUS_RANK = { up: 0, slow: 1, blocked: 2, down: 3 };
-  const STATUS_LABEL = { up: '在线', slow: '响应慢', blocked: '需验证', down: '不支持' };
+  const STATUS_LABEL = { up: '在线', slow: '响应慢', blocked: '点开即用', down: '不支持' };
 
   /* ---------------- 标题逐字拆分（桌面端） ---------------- */
   function splitChars() {
