@@ -404,6 +404,8 @@
     try { localStorage.setItem(THEME_KEY, t); } catch {}
   }
   (function initTheme() {
+    const forced = new URLSearchParams(location.search).get('theme');
+    if (forced === 'dark' || forced === 'light') { setTheme(forced); return; }
     let t = null;
     try { t = localStorage.getItem(THEME_KEY); } catch {}
     // 品牌默认亮色（Claude 纸感）；仅在用户手动切换后记忆
