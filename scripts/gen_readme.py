@@ -40,12 +40,11 @@ def main():
     for k in by_cat:
         by_cat[k].sort(key=lambda x: ({'up': 0, 'slow': 1, 'blocked': 2}.get(x['status'], 3),
                                       x.get('latency') or 99))
+    # 与前端同口径：精选池内按「能否直开 → 实测耗时」排，慢的靠后
     feat = sorted(
         [i for i in items if i.get('featured') and i.get('kind') != 'github'],
-        key=lambda x: (x.get('priority') or 999,
-                       0 if x['status'] == 'up' else 1,
-                       x.get('latency') or 99),
-    )[:20]
+        key=lambda x: (0 if x['status'] in ('up', 'blocked') else 1, x.get('latency') or 99),
+    )[:32]
 
     gen = data.get('generated_at', '')
     try:

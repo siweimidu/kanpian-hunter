@@ -40,7 +40,9 @@
     curtain: $('#curtain'),
   };
 
-  const STATUS_RANK = { up: 0, slow: 1, blocked: 2, down: 3 };
+  // up 与 blocked 都算「能直开」：blocked 只是 Cloudflare 点一下，
+  // 不该因为这一点被压到慢站后面
+  const STATUS_RANK = { up: 0, blocked: 0, slow: 1, down: 2 };
   const STATUS_LABEL = { up: '在线', slow: '响应慢', blocked: '点开即用', down: '不支持' };
 
   /* ---------------- 标题逐字拆分（桌面端） ---------------- */
@@ -168,12 +170,6 @@
   /* ---------------- 排序 ---------------- */
   function sortItems(list) {
     return [...list].sort((a, b) => {
-      const pa = typeof a.priority === 'number' && a.priority ? a.priority : 999;
-      const pb = typeof b.priority === 'number' && b.priority ? b.priority : 999;
-      if (pa !== pb) return pa - pb;
-      const fa = a.featured ? 0 : 1;
-      const fb = b.featured ? 0 : 1;
-      if (fa !== fb) return fa - fb;
       const sa = STATUS_RANK[a.status] ?? 4;
       const sb = STATUS_RANK[b.status] ?? 4;
       if (sa !== sb) return sa - sb;
@@ -210,7 +206,9 @@
 
   function renderFeatured() {
     const pool = state.items.filter((it) => it.kind !== 'github' && it.status !== 'down');
-    state.featured = sortItems(pool).slice(0, 20);
+    // 精选池 = 人工认可的好站；里面严格按实测速度排，慢的自动靠后
+    const curated = pool.filter((it) => it.featured);
+    state.featured = sortItems(curated.length >= 12 ? curated : pool).slice(0, 32);
     els.featuredGrid.innerHTML = state.featured.map(featHTML).join('');
     els.featCount.textContent = state.featured.length + ' 个';
     watchReveals(els.featuredGrid);
