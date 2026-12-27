@@ -43,15 +43,42 @@
   const STATUS_RANK = { up: 0, slow: 1, blocked: 2, down: 3 };
   const STATUS_LABEL = { up: '在线', slow: '响应慢', blocked: '需验证', down: '不支持' };
 
+  /* ---------------- 标题逐字拆分（桌面端） ---------------- */
+  function splitChars() {
+    if (staticMode || innerWidth < 861) return;
+    let n = 0;
+    const walk = (node) => {
+      [...node.childNodes].forEach((child) => {
+        if (child.nodeType === 3) {
+          const frag = document.createDocumentFragment();
+          [...child.textContent].forEach((ch) => {
+            const s = document.createElement('span');
+            s.className = 'char';
+            s.textContent = ch === ' ' ? '\u00a0' : ch;
+            s.style.setProperty('--i', n++);
+            frag.appendChild(s);
+          });
+          child.replaceWith(frag);
+        } else if (child.nodeType === 1) {
+          walk(child);
+        }
+      });
+    };
+    $$('.hero h1 .line > span').forEach((line) => walk(line));
+    document.documentElement.classList.add('has-split');
+  }
+
   /* ---------------- 数字滚动 ---------------- */
   function countUp(el, target, suffix = '', dur = 1400) {
-    if (staticMode) { el.textContent = target + suffix; return; }
+    const dec = Number(el.dataset.decimals || 0);
+    const fmt = (v) => (dec ? v.toFixed(dec) : Math.round(v)) + suffix;
+    if (staticMode) { el.textContent = fmt(target); return; }
     const start = performance.now();
     const from = 0;
     const ease = (t) => 1 - Math.pow(1 - t, 3);
     (function tick(now) {
       const p = Math.min(1, (now - start) / dur);
-      el.textContent = Math.round(from + (target - from) * ease(p)) + suffix;
+      el.textContent = fmt(from + (target - from) * ease(p));
       if (p < 1) requestAnimationFrame(tick);
     })(performance.now());
   }
@@ -206,19 +233,24 @@
     const list = filtered();
     if (reset) state.page = 0;
     const shown = list.slice(0, (state.page + 1) * state.pageSize);
-    els.grid.innerHTML = shown.map(cardHTML).join('');
-    els.totalCount.textContent = list.length + ' 个';
-    els.moreWrap.style.display = shown.length < list.length ? 'flex' : 'none';
-    els.moreBtn.textContent = `加载更多（还有 ${list.length - shown.length} 个）`;
-    if (!list.length) {
-      els.grid.innerHTML = '';
-      els.grid.insertAdjacentHTML('afterend', '');
-      els.moreWrap.style.display = 'none';
-      showEmpty(true);
+    const paint = () => {
+      els.grid.innerHTML = shown.map(cardHTML).join('');
+      els.totalCount.textContent = list.length + ' 个';
+      els.moreWrap.style.display = shown.length < list.length ? 'flex' : 'none';
+      els.moreBtn.textContent = `加载更多（还有 ${list.length - shown.length} 个）`;
+      showEmpty(!list.length);
+      watchReveals(els.grid);
+    };
+    // 筛选/搜索时给网格一个极短的离场，避免内容「瞬间换脸」
+    if (reset && els.grid.children.length && !staticMode) {
+      els.grid.classList.add('is-swapping');
+      setTimeout(() => {
+        paint();
+        els.grid.classList.remove('is-swapping');
+      }, 130);
     } else {
-      showEmpty(false);
+      paint();
     }
-    watchReveals(els.grid);
   }
 
   function showEmpty(on) {
@@ -290,12 +322,23 @@
     ticking = true;
     requestAnimationFrame(() => {
       const h = document.documentElement;
+      const y = h.scrollTop || scrollY;
       const max = h.scrollHeight - h.clientHeight;
-      const p = max > 0 ? (h.scrollTop / max) * 100 : 0;
+      const p = max > 0 ? (y / max) * 100 : 0;
       els.progress.style.setProperty('--p', p + '%');
-      els.nav.classList.toggle('is-stuck', scrollY > 40);
+      els.nav.classList.toggle('is-stuck', y > 40);
       const tb = els.toolbar.getBoundingClientRect();
       els.toolbar.classList.toggle('is-stuck', tb.top <= 62);
+      if (!staticMode) {
+        // 视差：光晕下移、标题上移淡出，制造纵深
+        const aurora = document.querySelector('.aurora');
+        if (aurora) aurora.style.translate = `0 ${Math.min(y * 0.16, 220)}px`;
+        const heroMain = document.querySelector('.hero-main');
+        if (heroMain && y < 900) {
+          heroMain.style.translate = `0 ${y * -0.055}px`;
+          heroMain.style.opacity = String(Math.max(0, 1 - y / 720));
+        }
+      }
       ticking = false;
     });
   }
@@ -327,6 +370,9 @@
         const rx = (my - 50) / 50 * -2.4;
         const ry = (mx - 50) / 50 * 2.4;
         card.style.transform = `perspective(900px) rotateX(${rx}deg) rotateY(${ry}deg) translateY(-3px)`;
+      } else {
+        // 普通卡片：磁吸——朝光标方向轻微位移
+        card.style.translate = `${((mx - 50) * 0.035).toFixed(2)}px ${((my - 50) * 0.045).toFixed(2)}px`;
       }
     }, { passive: true });
     document.addEventListener('pointerleave', (e) => {
@@ -336,6 +382,10 @@
     document.addEventListener('pointerout', (e) => {
       const card = e.target.closest && e.target.closest('.feat');
       if (card && !card.contains(e.relatedTarget)) card.style.transform = '';
+    }, true);
+    document.addEventListener('pointerout', (e) => {
+      const card = e.target.closest && e.target.closest('.card');
+      if (card && !card.contains(e.relatedTarget)) card.style.translate = '';
     }, true);
   }
 
@@ -413,5 +463,6 @@
     setTimeout(() => els.curtain.classList.add('is-done'), reduce ? 60 : 420);
   }
 
+  splitChars();
   boot();
 })();
