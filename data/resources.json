@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T06:22:59Z",
+ "generated_at": "2026-12-27T06:25:14Z",
  "total": 403,
  "categories": [
   {
@@ -495,7 +495,7 @@
    "name": "茶杯虎",
    "url": "https://cuptgr.com",
    "category": "online",
-   "desc": "热门影视在线观看",
+   "desc": "茶杯狐系列，片荒剧荒按标签乱逛最容易挖到冷门片",
    "tags": [],
    "mirrors": [],
    "status": "up",
@@ -2083,7 +2083,7 @@
    "name": "播剧网",
    "url": "https://www.ysxq.cc",
    "category": "short",
-   "desc": "最新电视剧电影在线观看与热门短剧追剧平台",
+   "desc": "电视剧与短剧为主，更新密度高，首页 1.5 秒内打开",
    "tags": [
     "短剧"
    ],
@@ -2298,7 +2298,7 @@
    "name": "泥巴影院",
    "url": "https://www.nbyy.cc",
    "category": "overseas",
-   "desc": "海外华人在线影院",
+   "desc": "欧美片与华语剧双线，播放器支持倍速与投屏",
    "tags": [],
    "mirrors": [],
    "status": "up",
@@ -2539,7 +2539,7 @@
    "name": "ebb 新番旧番",
    "url": "https://ebb.io",
    "category": "anime",
-   "desc": "ebb :: 新番舊番線上試看",
+   "desc": "新番旧番在线试看，加载极快，适合补番",
    "tags": [
     "动漫"
    ],
@@ -2609,7 +2609,7 @@
    "name": "樱花动漫",
    "url": "https://sakuras.me",
    "category": "anime",
-   "desc": "专注二次元ACG动漫BT迅雷下载",
+   "desc": "番剧 + 剧场版 + 国漫，另带 BT 下载入口",
    "tags": [
     "动漫",
     "磁力",
@@ -2722,7 +2722,7 @@
    "name": "七色番动漫视频网",
    "url": "https://7sefun.top",
    "category": "anime",
-   "desc": "(つェ⊂) 7SeFuN",
+   "desc": "(つェ⊂)",
    "tags": [
     "动漫",
     "二次元"
@@ -3089,7 +3089,7 @@
    "name": "奈飞工厂",
    "url": "https://www.netflixgc.com",
    "category": "anime",
-   "desc": "一个致力于免费提供Netflix影剧动漫的流媒体播放平台–奈飞工厂 NetflixGC",
+   "desc": "专做 Netflix 片单，自带中文字幕，新剧上线当天可看",
    "tags": [
     "Netflix",
     "动漫",

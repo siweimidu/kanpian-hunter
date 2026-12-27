@@ -118,6 +118,14 @@ DESC_FIX = {
     'baipiaozhe.ai': '用一句话描述剧情来搜片，找不到片名时特别好用',
     'kanju.ai': 'AI 找剧，输入剧情描述返回片名与可播来源',
     'dongpian17.com': 'AI 找片 + 片单 + 播放三合一',
+    'www.netflixgc.com': '专做 Netflix 片单，自带中文字幕，新剧上线当天可看',
+    'netflixgc.com': '专做 Netflix 片单，自带中文字幕，新剧上线当天可看',
+    'www.ysxq.cc': '电视剧与短剧为主，更新密度高，首页 1.5 秒内打开',
+    'www.nbyy.cc': '欧美片与华语剧双线，播放器支持倍速与投屏',
+    'ebb.io': '新番旧番在线试看，加载极快，适合补番',
+    'sakuras.me': '番剧 + 剧场版 + 国漫，另带 BT 下载入口',
+    'www.cuptgr.com': '茶杯狐系列，片荒剧荒按标签乱逛最容易挖到冷门片',
+    'cuptgr.com': '茶杯狐系列，片荒剧荒按标签乱逛最容易挖到冷门片',
 }
 
 # 继承上一轮的检测结果，避免重建时把 status 冲掉
@@ -167,6 +175,13 @@ if os.path.exists(csv_path):
                 desc = f'{cat_name}站点，打开即用'
             if dom in DESC_FIX:
                 desc = DESC_FIX[dom]
+            # 去掉描述尾部重复的站名/域名（"…平台-奈飞工厂 NetflixGC" 这类）
+            if name:
+                desc = re.sub(r'\s*[-–|]\s*' + re.escape(name) + r'\s*$', '', desc).strip()
+                desc = re.sub(re.escape(name) + r'\s*$', '', desc).strip(' -–|,，')
+                desc = re.sub(r'(?i)\s*' + re.escape(dom.replace('www.', '').split('.')[0]) + r'\s*$', '', desc).strip(' -–|,，')
+            if desc and desc[-1] not in '。！？…）)':
+                desc = desc.rstrip(' -–|,，、')
             mirrors = [m for m in (r.get('mirrors') or '').split(',') if m]
             st = 'blocked' if r['code'] == '403' else 'up'
             item = {

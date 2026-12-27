@@ -19,7 +19,7 @@
 <a href="LICENSE"><img src="https://img.shields.io/badge/许可-MIT-6E6D68?style=flat-square" alt="许可" /></a>
 <img src="https://img.shields.io/badge/检测-每天一次-C96442?style=flat-square" alt="检测" />
 
-<sub>最近一次全网检测：<strong>2026-12-27 14:22</strong>（北京时间）· 共 395 条可用资源</sub>
+<sub>最近一次全网检测：<strong>2026-12-27 14:25</strong>（北京时间）· 共 395 条可用资源</sub>
 
 </div>
 
@@ -73,7 +73,7 @@
 | 5 | **HDmoli** | `hdmoli.me` | 高清电影天堂 | 🟢 | 1.35s |
 | 6 | **看片狂人** | `kpkuang.one` | 资源量大、更新快，播放线路多，卡了直接换线 | 🟢 | 0.06s |
 | 7 | **飞流视频** | `www.flixflop.com` | 海量、优质、高清视频免费在线观看 | 🟢 | 0.17s |
-| 8 | **茶杯虎** | `cuptgr.com` | 热门影视在线观看 | 🟢 | 0.99s |
+| 8 | **茶杯虎** | `cuptgr.com` | 茶杯狐系列，片荒剧荒按标签乱逛最容易挖到冷门片 | 🟢 | 0.99s |
 | 9 | **嘀嗒影视** | `didahd.xyz` | 追剧神器 | 🟢 | 0.5s |
 | 10 | **低调影视** | `ddys.app` | 画质高、几乎无广告，更新紧跟院线与流媒体 | 🟢 | 0.7s |
 | 11 | **看电影呀** | `kankanya.pro` | 影视在线站，首页带人机验证，通过后直接搜片 | 🟢 | 0.63s |
@@ -81,11 +81,11 @@
 | 13 | **PPnix** | `www.ppnix.com` | 在线观看电影与电视剧，界面简洁 | 🟢 | 0.16s |
 | 14 | **LIBVIO** | `www.libvio.cam` | 蓝光/4K 资源站，画质档位分得细；主域 libvio.lat，另有 .app/.pw 入口 | 🟢 | 0.33s |
 | 15 | **好好看** | `www.hhkan0.com` | Netflix 新剧与韩国电影，更新快 | 🟢 | 0.94s |
-| 16 | **播剧网** | `www.ysxq.cc` | 最新电视剧电影在线观看与热门短剧追剧平台 | 🟢 | 0.42s |
-| 17 | **泥巴影院** | `www.nbyy.cc` | 海外华人在线影院 | 🟢 | 0.19s |
+| 16 | **播剧网** | `www.ysxq.cc` | 电视剧与短剧为主，更新密度高，首页 1.5 秒内打开 | 🟢 | 0.42s |
+| 17 | **泥巴影院** | `www.nbyy.cc` | 欧美片与华语剧双线，播放器支持倍速与投屏 | 🟢 | 0.19s |
 | 18 | **外剧迷** | `waijumi.xyz` | 高品质追剧随时看 每日更新最新美剧韩剧日剧 | 🟢 | 0.07s |
-| 19 | **ebb 新番旧番** | `ebb.io` | ebb :: 新番舊番線上試看 | 🟢 | 1.1s |
-| 20 | **樱花动漫** | `sakuras.me` | 专注二次元ACG动漫BT迅雷下载 | 🟢 | 1.6s |
+| 19 | **ebb 新番旧番** | `ebb.io` | 新番旧番在线试看，加载极快，适合补番 | 🟢 | 1.1s |
+| 20 | **樱花动漫** | `sakuras.me` | 番剧 + 剧场版 + 国漫，另带 BT 下载入口 | 🟢 | 1.6s |
 
 ## 在线观影
 
@@ -157,7 +157,7 @@
 | 大黄鸭影院APP | [dahuangya.cc](https://dahuangya.cc) | 官方下载 全网影视免费看 | 🟢 | 0.93s |
 | 好好看 | [www.hhkan0.com](https://www.hhkan0.com) | Netflix 新剧与韩国电影，更新快 | 🟢 | 0.94s |
 | 不卡顿影视 | [www.yingshiso.top](https://www.yingshiso.top) | 在线观影站点，打开即用 | 🟢 | 0.96s |
-| 茶杯虎 | [cuptgr.com](https://cuptgr.com) | 热门影视在线观看 | 🟢 | 0.99s |
+| 茶杯虎 | [cuptgr.com](https://cuptgr.com) | 茶杯狐系列，片荒剧荒按标签乱逛最容易挖到冷门片 | 🟢 | 0.99s |
 | 注视影视 | [gazes.store](https://gazes.store) | 免费在线观影 | 🟢 | 0.99s |
 | 好好看 | [www.hhkan2.com](https://www.hhkan2.com) | 最新Netflix新剧 韩国电影免费在线观看 | 🟢 | 1.01s |
 | 威视TV-海量高清在线影视库 | [weishitv.xyz](https://weishitv.xyz) | 在线观影站点，打开即用 | 🟢 | 1.04s |
@@ -234,7 +234,7 @@
 | Kazumi 官网 | [kazumi.app](https://kazumi.app) | 跨平台番剧采集与在线观看应用 | 🟢 | 0.2s |
 | 专注动漫的门户网站 | [yhdmoe.com](https://yhdmoe.com) | 樱花动漫 | 🟢 | 0.2s |
 | 天使动漫论坛 | [www.tsdm39.com](https://www.tsdm39.com) | 梦开始的地方 一个能轻松聊天结识同好的温馨小论坛 Angel Beats TSDM字幕组 天使动漫网 -… | 🟢 | 0.2s |
-| 奈飞工厂 | [www.netflixgc.com](https://www.netflixgc.com) | 一个致力于免费提供Netflix影剧动漫的流媒体播放平台–奈飞工厂 NetflixGC | 🟢 | 0.21s |
+| 奈飞工厂 | [www.netflixgc.com](https://www.netflixgc.com) | 专做 Netflix 片单，自带中文字幕，新剧上线当天可看 | 🟢 | 0.21s |
 | Safebooru | [safebooru.org](https://safebooru.org) | Anime picture search engine! | 🟢 | 0.22s |
 | Security check | [www.animenewsnetwork.com](https://www.animenewsnetwork.com) | Anime News Network | 🟢 | 0.23s |
 | 免费动漫,好看的动漫,泡面番 | [www.pinxinfan.com](https://www.pinxinfan.com) | 品新番动漫网 | 🟢 | 0.26s |
@@ -280,16 +280,16 @@
 | 日漫番剧推荐与新番排期 | [www.mutedm.com](https://www.mutedm.com) | MuteFun动漫 | 🟢 | 1.03s |
 | 卡通站-国语动漫 | [antoc.cn](https://antoc.cn) | 国语动画 AKKDH动漫 | 🟢 | 1.05s |
 | 酷米-最新最好看的动画片大全 | [kumi.cn](https://kumi.cn) | 动漫番剧站点，打开即用 | 🟢 | 1.09s |
-| ebb 新番旧番 | [ebb.io](https://ebb.io) | ebb :: 新番舊番線上試看 | 🟢 | 1.1s |
+| ebb 新番旧番 | [ebb.io](https://ebb.io) | 新番旧番在线试看，加载极快，适合补番 | 🟢 | 1.1s |
 | AnimeTrace-以图识番-在线AI识番引擎 | [ai.animedb.cn](https://ai.animedb.cn) | 日漫识别 动漫查询 动漫基因库 | 🟢 | 1.17s |
 | 星音动漫网 与你畅聊二次元世界 | [www.xydm.net](https://www.xydm.net) | Powered by Discuz! | 🟢 | 1.2s |
 | 二次元综合导航 | [ecynav.com](https://ecynav.com) | 动漫游戏漫画精选站点 | 🟢 | 1.29s |
 | 二次元网址导航，聚番剧、动漫、漫画、动画、游戏、 | [kz87.com](https://kz87.com) | 小说的一站式二次元平台 | 🟢 | 1.32s |
-| 七色番动漫视频网 | [7sefun.top](https://7sefun.top) | (つェ⊂) 7SeFuN | 🟢 | 1.38s |
+| 七色番动漫视频网 | [7sefun.top](https://7sefun.top) | (つェ⊂) | 🟢 | 1.38s |
 | 樱之空动漫基地・skr.cc或dmjd.com❀ | [www.skr1.cc](https://www.skr1.cc) | 樱花之空中舞一夜−动漫在线播放网站 | 🟢 | 1.48s |
 | 在线追剧看片平台_电影剧集动漫综艺实时更新 | [www.juchangtv.cc](https://www.juchangtv.cc) | 在线追剧看片平台 电影剧集动漫综艺实时更新 - 剧场tv | 🟢 | 1.49s |
 | AniFun 一起发现动漫与ACG的乐趣 | [anifun.cn](https://anifun.cn) | 动漫番剧站点，打开即用 | 🟢 | 1.58s |
-| 樱花动漫 | [sakuras.me](https://sakuras.me) | 专注二次元ACG动漫BT迅雷下载 | 🟢 | 1.6s |
+| 樱花动漫 | [sakuras.me](https://sakuras.me) | 番剧 + 剧场版 + 国漫，另带 BT 下载入口 | 🟢 | 1.6s |
 | 哆啦新番社 | [www.dora-video.cn](https://www.dora-video.cn) | 视频站 - 哆啦A梦新番 - 哆啦a梦新番2025 - ドラえもん | 🟢 | 1.64s |
 | HDmoli | [www.hdmoli.com](https://www.hdmoli.com) | 高清电影、剧集与动画资源下载 | 🟢 | 1.67s |
 | 番茄动漫 二次元的异世界之旅 | [www.fqdm.cc](https://www.fqdm.cc) | 动漫番剧站点，打开即用 | 🟢 | 1.8s |
@@ -316,7 +316,7 @@
 | 美剧2046发布页 | [mj2046.com](https://mj2046.com) | 最新美剧地址 美剧在线观看 防失联永久域名 | 🟢 | 0.09s |
 | 欧乐影院 | [www.oleol.com](https://www.oleol.com) | 海外华人在线影院 高清电影电视剧动漫免费在线观看 | 🟢 | 0.09s |
 | 追新番 | [www.fanxinzhui.com](https://www.fanxinzhui.com) | 日剧与影视资源站 | 🟢 | 0.1s |
-| 泥巴影院 | [www.nbyy.cc](https://www.nbyy.cc) | 海外华人在线影院 | 🟢 | 0.19s |
+| 泥巴影院 | [www.nbyy.cc](https://www.nbyy.cc) | 欧美片与华语剧双线，播放器支持倍速与投屏 | 🟢 | 0.19s |
 | K-Drama Vault — Hidden K | [kdrama-vault.surge.sh](https://kdrama-vault.surge.sh) | Drama Sites | 🟢 | 0.3s |
 | 游子视频-北美华人海外在线观看-youzisp. | [youzisp.tv](https://youzisp.tv) | com | 🟢 | 0.42s |
 | 韩剧网 | [hanjudada.com](https://hanjudada.com) | 韩剧TV-韩国电视剧-最新韩剧在线观看 - 韩剧达达 | 🟢 | 0.53s |
@@ -341,7 +341,7 @@
 | 欧乐影院Pro | [www.oleov.com](https://www.oleov.com) | 最新电影电视剧动漫综艺短剧免费在线观看 | 🟢 | 0.19s |
 | PandFlix | [pandflix.com](https://pandflix.com) | 免费在线观看电影电视剧动漫综艺短剧 | 🟢 | 0.27s |
 | 1分钟搞定【免费】【在线观看】【4K】【原盘】【 | [www.languangdy.com](https://www.languangdy.com) | 高清电影】和全网电视剧/短剧-中国蓝光网丨蓝光电影网 蓝光影院 高清电影网 高清电影 蓝光原盘… | 🟢 | 0.35s |
-| 播剧网 | [www.ysxq.cc](https://www.ysxq.cc) | 最新电视剧电影在线观看与热门短剧追剧平台 | 🟢 | 0.42s |
+| 播剧网 | [www.ysxq.cc](https://www.ysxq.cc) | 电视剧与短剧为主，更新密度高，首页 1.5 秒内打开 | 🟢 | 0.42s |
 | 黑夜影院 | [darkvod.com](https://darkvod.com) | 电影、电视剧、短剧在线观看 | 🟢 | 0.66s |
 | 影视森林 | [imtlink.com](https://imtlink.com) | 全网短剧大全 热门电影电视剧在线观看 | 🟢 | 0.85s |
 | 新视觉影院 | [www.sypfjy.com](https://www.sypfjy.com) | 热门短剧影视大全 热门电影电视剧在线观看 | 🟢 | 0.86s |
