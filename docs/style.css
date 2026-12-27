@@ -2,7 +2,18 @@
    Awesome Zhuiju Pro — Claude 亮色设计系统
    Tokens 取自 Anthropic Claude 设计系统（terra-cotta #C96442）
    ============================================================ */
-@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Lora:ital,wght@0,400;0,500;1,400&family=Newsreader:ital,opsz,wght@0,18..72,200;0,18..72,300;0,18..72,400;0,18..72,500;1,18..72,300;1,18..72,400&family=Geist+Mono:wght@400;500&family=Noto+Serif+SC:wght@200;300;400;500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Lora:ital,wght@0,400;0,500;1,400&family=Newsreader:ital,opsz,wght@0,18..72,200;0,18..72,300;0,18..72,400;0,18..72,500;1,18..72,300;1,18..72,400&family=Geist+Mono:wght@400;500&display=swap');
+
+@font-face {
+  font-family: "Song Pro";
+  src: url("assets/fonts/noto-serif-sc-400.woff2") format("woff2");
+  font-weight: 100 600;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+4E00-9FFF, U+3000-303F, U+FF00-FFEF;
+}
+
+
 
 :root {
   /* primitive */
@@ -43,9 +54,9 @@
   --border: var(--border-200);
 
   /* type */
-  --font-display: Newsreader, "Noto Serif SC", "Source Han Serif SC", "Noto Serif CJK SC", "Songti SC", "STSong", Georgia, ui-serif, serif;
+  --font-display: Newsreader, "Song Pro", "Noto Serif SC", "Source Han Serif SC", "Noto Serif CJK SC", "Songti SC", "STSong", Georgia, ui-serif, serif;
   --font-sans: Poppins, "PingFang SC", "Noto Sans SC", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
-  --font-serif: Lora, "Noto Serif SC", "Source Han Serif SC", Georgia, ui-serif, serif;
+  --font-serif: Lora, "Song Pro", "Noto Serif SC", "Source Han Serif SC", Georgia, ui-serif, serif;
   --font-mono: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
 
   /* geometry */
