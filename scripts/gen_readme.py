@@ -8,7 +8,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, 'data', 'resources.json')
 OUT = os.path.join(ROOT, 'README.md')
 
-REPO = 'awesome-zhuiju-pro'
+REPO = 'kanpian-hunter'
 OWNER = os.environ.get('GITHUB_REPOSITORY_OWNER', 'yourname')
 SITE = os.environ.get('SITE_URL', f'https://{OWNER}.github.io/{REPO}/')
 
@@ -53,9 +53,9 @@ def main():
     A = L.append
     A('<div align="center">')
     A('')
-    A('<img src="docs/assets/logo.svg" width="86" height="86" alt="Awesome Zhuiju Pro" />')
+    A('<img src="docs/assets/logo.svg" width="86" height="86" alt="Kanpian Hunter" />')
     A('')
-    A('# Awesome Zhuiju Pro')
+    A('# Kanpian Hunter')
     A('')
     A('### 免费无广告的追剧资源指南')
     A('')
