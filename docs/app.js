@@ -86,10 +86,15 @@
   /* ---------------- 揭示观察器 ---------------- */
   const revealIO = new IntersectionObserver((entries) => {
     entries.forEach((e) => {
-      if (e.isIntersecting) {
-        e.target.classList.add('is-in');
-        revealIO.unobserve(e.target);
+      if (!e.isIntersecting) return;
+      const el = e.target;
+      const d = Number(el.dataset.d || 0);
+      if (d) {
+        el.style.transitionDelay = d + 'ms';
+        setTimeout(() => { el.style.transitionDelay = ''; }, d + 950);
       }
+      el.classList.add('is-in');
+      revealIO.unobserve(el);
     });
   }, { rootMargin: '0px 0px -8% 0px', threshold: 0.06 });
 
@@ -115,12 +120,12 @@
     return `<span class="lat${fast}">${it.latency.toFixed(2)}s</span>`;
   }
 
-  function cardHTML(it) {
+  function cardHTML(it, i = 0) {
     const tags = (it.tags || []).slice(0, 3)
       .map((t) => `<span class="tag">${escapeHTML(t)}</span>`).join('');
     const desc = it.desc ? escapeHTML(it.desc) : '';
     return `
-      <a class="card reveal" href="${it.url}" target="_blank" rel="noopener noreferrer">
+      <a class="card reveal" data-d="${(i % 12) * 38}" href="${it.url}" target="_blank" rel="noopener noreferrer">
         <div class="card-top">
           ${statusDot(it.status)}
           <div style="min-width:0;flex:1">
@@ -217,8 +222,8 @@
         && !['endpoint', 'tvbox', 'iptv'].includes(i.category))
       .sort((a, b) => (b.featured ? 1 : 0) - (a.featured ? 1 : 0) || a.latency - b.latency)
       .slice(0, 5);
-    list.innerHTML = pool.map((it) => `
-      <div class="live-row">
+    list.innerHTML = pool.map((it, i) => `
+      <div class="live-row" style="--i:${i}">
         <i class="status-dot ${it.status}"></i>
         <span class="host">${escapeHTML(hostOf(it.url))}</span>
         <span class="ms${it.latency < 1 ? ' good' : ''}">${it.latency.toFixed(2)}s</span>
@@ -234,7 +239,7 @@
     if (reset) state.page = 0;
     const shown = list.slice(0, (state.page + 1) * state.pageSize);
     const paint = () => {
-      els.grid.innerHTML = shown.map(cardHTML).join('');
+      els.grid.innerHTML = shown.map((it, i) => cardHTML(it, i)).join('');
       els.totalCount.textContent = list.length + ' 个';
       els.moreWrap.style.display = shown.length < list.length ? 'flex' : 'none';
       els.moreBtn.textContent = `加载更多（还有 ${list.length - shown.length} 个）`;
@@ -299,7 +304,7 @@
     const list = filtered();
     const shown = list.slice(0, (state.page + 1) * state.pageSize);
     const before = els.grid.children.length;
-    els.grid.innerHTML = shown.map(cardHTML).join('');
+    els.grid.innerHTML = shown.map((it, i) => cardHTML(it, i)).join('');
     els.moreWrap.style.display = shown.length < list.length ? 'flex' : 'none';
     els.moreBtn.textContent = `加载更多（还有 ${list.length - shown.length} 个）`;
     watchReveals(els.grid);
@@ -461,6 +466,11 @@
     });
 
     setTimeout(() => els.curtain.classList.add('is-done'), reduce ? 60 : 420);
+
+    // 兜底：无滚动输入或 observer 未触发时，2.6s 后强制显示已渲染内容
+    setTimeout(() => {
+      $$('.reveal:not(.is-in)').forEach((el) => el.classList.add('is-in'));
+    }, 2600);
   }
 
   splitChars();

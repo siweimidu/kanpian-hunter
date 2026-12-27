@@ -208,6 +208,10 @@ body.has-pointer .spotlight { opacity: 1; }
   padding: 14px clamp(18px, 4vw, 56px);
   transition: background .45s var(--ease-out), border-color .45s, padding .45s var(--ease-out);
   border-bottom: 1px solid transparent;
+  /* 常驻一层极淡的毛玻璃，避免内容从导航下方穿过时叠字 */
+  background: color-mix(in srgb, var(--background) 48%, transparent);
+  backdrop-filter: blur(10px) saturate(1.2);
+  -webkit-backdrop-filter: blur(10px) saturate(1.2);
 }
 .nav.is-stuck {
   background: color-mix(in srgb, var(--background) 82%, transparent);
@@ -312,6 +316,8 @@ main { position: relative; z-index: 2; }
   align-items: center; gap: 10px;
   padding: 9px 0; border-bottom: 1px solid var(--border);
   font-size: 12px;
+  animation: fadeUp .55s var(--ease-out) both;
+  animation-delay: calc(var(--i, 0) * 70ms + 780ms);
 }
 .live-row:last-child { border-bottom: 0; }
 .live-row .host {
@@ -459,6 +465,7 @@ main { position: relative; z-index: 2; }
 }
 .btn-primary:hover { transform: translateY(-2px) scale(1.02); box-shadow: 0 14px 40px -12px rgba(201,100,66,.55); }
 .btn-primary:hover svg { transform: translateX(3px); }
+.btn:active { transform: scale(.965); transition-duration: .09s; }
 .btn-ghost {
   border: 1px solid var(--border); color: var(--text-600);
   background: color-mix(in srgb, var(--surface) 60%, transparent);
@@ -737,9 +744,14 @@ footer {
 .curtain {
   position: fixed; inset: 0; z-index: 100; background: var(--background);
   display: grid; place-items: center;
-  animation: curtainOut .75s var(--ease-out) .55s forwards;
+  clip-path: inset(0 0 0 0);
+  animation: curtainOut .85s var(--ease-inout) .5s forwards;
 }
-@keyframes curtainOut { to { opacity: 0; visibility: hidden; } }
+@keyframes curtainOut {
+  0% { opacity: 1; clip-path: inset(0 0 0 0); }
+  70% { opacity: 1; }
+  100% { opacity: 0; visibility: hidden; clip-path: inset(50% 0 50% 0); }
+}
 .curtain span {
   font-family: var(--font-display); font-size: 15px; letter-spacing: .3em;
   text-transform: uppercase; color: var(--text-400);
