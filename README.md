@@ -14,12 +14,12 @@
 </p>
 
 <a href="https://siweimidu.github.io/kanpian-hunter/"><img src="https://img.shields.io/badge/网站-在线浏览-C96442?style=for-the-badge" alt="网站" /></a>
-<a href="data/resources.json"><img src="https://img.shields.io/badge/资源收录-395-3D3929?style=flat-square" alt="资源数" /></a>
+<a href="data/resources.json"><img src="https://img.shields.io/badge/资源收录-396-3D3929?style=flat-square" alt="资源数" /></a>
 <img src="https://img.shields.io/badge/今日存活率-98.0%25-788C5D?style=flat-square" alt="存活率" />
 <a href="LICENSE"><img src="https://img.shields.io/badge/许可-MIT-6E6D68?style=flat-square" alt="许可" /></a>
 <img src="https://img.shields.io/badge/检测-每天一次-C96442?style=flat-square" alt="检测" />
 
-<sub>最近一次全网检测：<strong>2026-12-27 14:25</strong>（北京时间）· 共 395 条可用资源</sub>
+<sub>最近一次全网检测：<strong>2026-12-27 15:12</strong>（北京时间）· 共 396 条可用资源</sub>
 
 </div>
 
@@ -29,7 +29,7 @@
 
 | | 常见影视导航清单 | 本仓库 |
 |---|---|---|
-| 收录量 | 几十条 | **395 条**，16 个分类 |
+| 收录量 | 几十条 | **396 条**，16 个分类 |
 | 有效性 | 靠人工不定期维护 | **每天自动巡检**，HTTP 状态 + 响应耗时全部记录在案 |
 | 失效处理 | 留在清单里 | 连续失效自动从清单移除，数据里保留历史 |
 | 数据形态 | 只有 Markdown | **结构化 JSON**，可被任何程序消费 |
@@ -40,7 +40,7 @@
 
 ## 目录
 
-- [在线观影](#在线观影)（101）
+- [在线观影](#在线观影)（102）
 - [正版免费](#正版免费)（13）
 - [动漫番剧](#动漫番剧)（83）
 - [海外剧集](#海外剧集)（19）
@@ -89,7 +89,7 @@
 
 ## 在线观影
 
-共 **101** 条，按状态与响应速度排序。
+共 **102** 条，按状态与响应速度排序。
 
 | 站点 | 链接 | 说明 | 状态 | 响应 |
 |---|---|---|---|---|
@@ -176,6 +176,7 @@
 | 金牌影院_免费在线播放_高清全集_电影网站_在线 | [vv3nwjk.com](https://vv3nwjk.com) | 金牌影院 免费在线播放 高清全集 电影网站 在线视频 | 🟢 | 2.01s |
 | 极光影视_免费在线播放_高清全集_电影网站_在线 | [hellociqryx6e.com](https://hellociqryx6e.com) | 极光影视 免费在线播放 高清全集 电影网站 在线视频 | 🟢 | 2.4s |
 | 发现TV | [faxiantv.cc](https://faxiantv.cc) | 免费在线影视搜索与观看平台 | 🟢 | 2.55s |
+| 大米星球 | [www.dmxq.fun](https://www.dmxq.fun) | 奈飞 Netflix 免费看，每天更新欧美日韩剧与最新韩国电影 | 🟢 | 6.14s |
 | 爱电影_免费在线播放_高清全集_电影网站_在线视 | [kuhh4jo.com](https://kuhh4jo.com) | 爱电影 免费在线播放 高清全集 电影网站 在线视频 | 🟡 | 3.2s |
 | 界影视_免费在线播放_高清全集_电影网站_在线视 | [www.hkybqufgh.com](https://www.hkybqufgh.com) | 界影视 免费在线播放 高清全集 电影网站 在线视频 | 🟡 | 4.75s |
 | 1234影视 | [1234yy.cc](https://1234yy.cc) | 综合影视站，首页有反爬守卫，浏览器直接开即可 | 🟡 | 9.15s |

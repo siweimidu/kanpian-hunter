@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-27T06:25:14Z",
- "total": 403,
+ "generated_at": "2026-12-27T07:12:33Z",
+ "total": 404,
  "categories": [
   {
    "key": "online",
@@ -5417,6 +5417,24 @@
    "http_code": 200
   },
   {
+   "id": "www.dmxq.fun",
+   "name": "大米星球",
+   "url": "https://www.dmxq.fun",
+   "category": "online",
+   "desc": "奈飞 Netflix 免费看，每天更新欧美日韩剧与最新韩国电影",
+   "tags": [
+    "Netflix",
+    "韩剧",
+    "美剧"
+   ],
+   "mirrors": [],
+   "status": "up",
+   "latency": 6.14,
+   "checked_at": "2026-12-27T13:30:00Z",
+   "free": true,
+   "featured": true
+  },
+  {
    "id": "gh:youhunwl/tvapp",
    "name": "TVAPP",
    "url": "https://github.com/youhunwl/TVAPP",
@@ -7304,12 +7322,12 @@
   }
  ],
  "stats": {
-  "total": 403,
-  "up": 361,
+  "total": 404,
+  "up": 362,
   "slow": 8,
   "blocked": 26,
   "down": 8,
   "alive_rate": 98.0,
-  "median_latency": 0.53
+  "median_latency": 0.54
  }
 }

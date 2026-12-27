@@ -14,5 +14,15 @@
     "category": "official",
     "desc": "免费电影与剧集流媒体，多语言界面，无需注册",
     "tags": ["电影", "剧集", "免注册"]
+  },
+  {
+    "id": "www.dmxq.fun",
+    "name": "大米星球",
+    "url": "https://www.dmxq.fun",
+    "category": "online",
+    "desc": "奈飞 Netflix 免费看，每天更新欧美日韩剧与最新韩国电影",
+    "tags": ["Netflix", "韩剧", "美剧"],
+    "latency": 6.14,
+    "status": "up"
   }
 ]
