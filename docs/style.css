@@ -359,7 +359,7 @@ main { position: relative; z-index: 2; }
 .hero h1 {
   font-family: var(--font-display);
   font-size: clamp(2.5rem, 5.9vw, 5rem);
-  line-height: 1.1; letter-spacing: -.035em; font-weight: 400;
+  line-height: 1.06; letter-spacing: -.035em; font-weight: 400;
   margin: 24px 0 0; max-width: 15em;
   color: var(--text-900);
 }
@@ -369,8 +369,8 @@ main { position: relative; z-index: 2; }
 .hero h1 .line {
   display: block;
   overflow: hidden;
-  padding: .16em .16em .19em;
-  margin: -.16em -.16em -.19em;
+  padding: .1em .12em .15em;
+  margin: -.1em -.12em -.15em;
 }
 .hero h1 .line > span {
   display: block;
@@ -399,7 +399,7 @@ main { position: relative; z-index: 2; }
 
 .hero-sub {
   font-family: var(--font-serif); font-size: clamp(16px, 1.5vw, 19px);
-  color: var(--text-700); max-width: 33em; margin: 18px 0 0; text-wrap: pretty;
+  color: var(--text-700); max-width: 35em; margin: 18px 0 0; text-wrap: pretty;
   animation: fadeUp .95s var(--ease-out) .38s both;
 }
 .dark .hero-sub { color: var(--muted-fg); }
