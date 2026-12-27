@@ -251,10 +251,11 @@ body.has-pointer .spotlight { opacity: 1; }
 .icon-btn {
   width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center;
   border: 1px solid var(--border); color: var(--muted-fg);
+  padding: 0; flex: none; box-sizing: border-box;
   transition: transform .4s var(--ease-spring), color .25s, border-color .25s, background .25s;
 }
 .icon-btn:hover { color: var(--brand-500); border-color: var(--brand-300); background: var(--brand-50); transform: translateY(-2px); }
-.icon-btn svg { width: 16px; height: 16px; }
+.icon-btn svg { width: 15px; height: 15px; display: block; }
 
 /* ---------- 主容器 ---------- */
 main { position: relative; z-index: 2; }

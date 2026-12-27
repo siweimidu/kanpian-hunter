@@ -33,6 +33,8 @@ def main():
     with open(DATA, encoding='utf-8') as f:
         data = json.load(f)
     items = [i for i in data['items'] if i.get('status') != 'down']
+    total = data.get('total') or len(items)
+    usable = len(items)
     stats = data.get('stats') or {}
     by_cat = {}
     for it in items:
@@ -71,12 +73,12 @@ def main():
     A('</p>')
     A('')
     A(f'<a href="{SITE}"><img src="https://img.shields.io/badge/网站-在线浏览-C96442?style=for-the-badge" alt="网站" /></a>')
-    A(f'<a href="data/resources.json"><img src="https://img.shields.io/badge/资源收录-{len(items)}-3D3929?style=flat-square" alt="资源数" /></a>')
-    A(f'<img src="https://img.shields.io/badge/今日存活率-{stats.get("alive_rate", 0)}%25-788C5D?style=flat-square" alt="存活率" />')
+    A(f'<a href="data/resources.json"><img src="https://img.shields.io/badge/资源收录-{total}-3D3929?style=flat-square" alt="资源数" /></a>')
+    A(f'<img src="https://img.shields.io/badge/今日可用-{usable}-788C5D?style=flat-square" alt="存活率" />')
     A('<a href="LICENSE"><img src="https://img.shields.io/badge/许可-MIT-6E6D68?style=flat-square" alt="许可" /></a>')
     A('<img src="https://img.shields.io/badge/检测-每天一次-C96442?style=flat-square" alt="检测" />')
     A('')
-    A(f'<sub>最近一次全网检测：<strong>{gen_local}</strong>（北京时间）· 共 {len(items)} 条可用资源</sub>')
+    A(f'<sub>最近一次全网检测：<strong>{gen_local}</strong>（北京时间）· 共 {total} 条收录 · 当前 {usable} 条可用</sub>')
     A('')
     A('</div>')
     A('')
@@ -86,7 +88,7 @@ def main():
     A('')
     A('| | 常见影视导航清单 | 本仓库 |')
     A('|---|---|---|')
-    A(f'| 收录量 | 几十条 | **{len(items)} 条**，16 个分类 |')
+    A(f'| 收录量 | 几十条 | **{total} 条**（当前 {usable} 条可用），16 个分类 |')
     A('| 有效性 | 靠人工不定期维护 | **每天自动巡检**，HTTP 状态 + 响应耗时全部记录在案 |')
     A('| 失效处理 | 留在清单里 | 连续失效自动从清单移除，数据里保留历史 |')
     A('| 数据形态 | 只有 Markdown | **结构化 JSON**，可被任何程序消费 |')

@@ -14,12 +14,12 @@
 </p>
 
 <a href="https://siweimidu.github.io/kanpian-hunter/"><img src="https://img.shields.io/badge/网站-在线浏览-C96442?style=for-the-badge" alt="网站" /></a>
-<a href="data/resources.json"><img src="https://img.shields.io/badge/资源收录-390-3D3929?style=flat-square" alt="资源数" /></a>
-<img src="https://img.shields.io/badge/今日存活率-98.0%25-788C5D?style=flat-square" alt="存活率" />
+<a href="data/resources.json"><img src="https://img.shields.io/badge/资源收录-398-3D3929?style=flat-square" alt="资源数" /></a>
+<img src="https://img.shields.io/badge/今日可用-390-788C5D?style=flat-square" alt="存活率" />
 <a href="LICENSE"><img src="https://img.shields.io/badge/许可-MIT-6E6D68?style=flat-square" alt="许可" /></a>
 <img src="https://img.shields.io/badge/检测-每天一次-C96442?style=flat-square" alt="检测" />
 
-<sub>最近一次全网检测：<strong>2026-12-27 16:10</strong>（北京时间）· 共 390 条可用资源</sub>
+<sub>最近一次全网检测：<strong>2026-12-27 16:10</strong>（北京时间）· 共 398 条收录 · 当前 390 条可用</sub>
 
 </div>
 
@@ -29,7 +29,7 @@
 
 | | 常见影视导航清单 | 本仓库 |
 |---|---|---|
-| 收录量 | 几十条 | **390 条**，16 个分类 |
+| 收录量 | 几十条 | **398 条**（当前 390 条可用），16 个分类 |
 | 有效性 | 靠人工不定期维护 | **每天自动巡检**，HTTP 状态 + 响应耗时全部记录在案 |
 | 失效处理 | 留在清单里 | 连续失效自动从清单移除，数据里保留历史 |
 | 数据形态 | 只有 Markdown | **结构化 JSON**，可被任何程序消费 |

@@ -232,7 +232,10 @@
     const t = $('#liveTime');
     if (t) t.textContent = humanTime(state.data.generated_at);
     const tot = $('#liveTotal');
-    if (tot) tot.textContent = state.items.length + ' 条在册';
+    if (tot) {
+      const total = typeof state.data.total === 'number' ? state.data.total : state.items.length;
+      tot.textContent = `${state.items.length} / ${total} 可用`;
+    }
   }
 
   function renderGrid(reset = true) {
@@ -445,9 +448,10 @@
     const stats = state.data.stats || {};
     // 统计数字
     const nums = $$('.stat-num', els.stats);
-    const total = state.items.length;
+    const total = typeof state.data.total === 'number' ? state.data.total : state.items.length;
+    const usable = state.items.length;
     if (nums[0]) { nums[0].dataset.count = total; }
-    if (nums[1]) { nums[1].dataset.count = stats.alive_rate ?? 97; }
+    if (nums[1]) { nums[1].dataset.count = usable; }
     if (nums[2]) { nums[2].dataset.count = (state.data.categories || []).filter(c => state.items.some(i => i.category === c.key)).length || 16; }
     if (nums[3]) { nums[3].dataset.count = stats.median_latency ?? 3; }
 
