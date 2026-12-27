@@ -19,7 +19,7 @@
 <a href="LICENSE"><img src="https://img.shields.io/badge/许可-MIT-6E6D68?style=flat-square" alt="许可" /></a>
 <img src="https://img.shields.io/badge/检测-每天一次-C96442?style=flat-square" alt="检测" />
 
-<sub>最近一次全网检测：<strong>2026-12-27 13:59</strong>（北京时间）· 共 395 条可用资源</sub>
+<sub>最近一次全网检测：<strong>2026-12-27 14:21</strong>（北京时间）· 共 395 条可用资源</sub>
 
 </div>
 
@@ -71,7 +71,7 @@
 | 3 | **麦田影院** | `mtyy1.com` | 好看的电影电视剧,海量高清影视免费在线观看 | 🟢 | 0.76s |
 | 4 | **努努影院** | `nnyy.la` | 免费在线影院，高清影视无广告观看 | 🟢 | 0.56s |
 | 5 | **HDmoli** | `hdmoli.me` | 高清电影天堂 | 🟢 | 1.35s |
-| 6 | **看片狂人** | `kpkuang.one` | 看片狂人 | 🟢 | 0.06s |
+| 6 | **看片狂人** | `kpkuang.one` | 在线观影站点，打开即用 | 🟢 | 0.06s |
 | 7 | **飞流视频** | `www.flixflop.com` | 海量、优质、高清视频免费在线观看 | 🟢 | 0.17s |
 | 8 | **茶杯虎** | `cuptgr.com` | 热门影视在线观看 | 🟢 | 0.99s |
 | 9 | **嘀嗒影视** | `didahd.xyz` | 追剧神器 | 🟢 | 0.5s |
@@ -94,7 +94,7 @@
 | 站点 | 链接 | 说明 | 状态 | 响应 |
 |---|---|---|---|---|
 | bestmovies.fun | [bestmovies.fun](https://bestmovies.fun) | 在线观影站点 | 🟢 | 0.04s |
-| 看片狂人 | [kpkuang.one](https://kpkuang.one) | 看片狂人 | 🟢 | 0.06s |
+| 看片狂人 | [kpkuang.one](https://kpkuang.one) | 在线观影站点，打开即用 | 🟢 | 0.06s |
 | Home | [filmrise.com](https://filmrise.com) | 在线观影站点，打开即用 | 🟢 | 0.07s |
 | 洛雪TV · 影视推荐 | [tv.lxyy.club](https://tv.lxyy.club) | 在线观影站点，打开即用 | 🟢 | 0.08s |
 | 易看影院- 最新电影电视剧免费观看-高清无广告在 | [www.ece8.com](https://www.ece8.com) | 线影视 | 🟢 | 0.08s |
