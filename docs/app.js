@@ -188,7 +188,7 @@
       .filter((i) => i.status === 'up'
         && typeof i.latency === 'number' && i.latency > 0
         && !['endpoint', 'tvbox', 'iptv'].includes(i.category))
-      .sort((a, b) => a.latency - b.latency)
+      .sort((a, b) => (b.featured ? 1 : 0) - (a.featured ? 1 : 0) || a.latency - b.latency)
       .slice(0, 5);
     list.innerHTML = pool.map((it) => `
       <div class="live-row">
