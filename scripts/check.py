@@ -74,6 +74,16 @@ def check(item):
             item.pop('via_proxy', None)
     else:
         item.pop('via_proxy', None)
+    # 抖动保护：单次失败不直接判死，连续 2 轮失败才降级为 down
+    if st == 'down':
+        streak = int(item.get('fail_streak') or 0) + 1
+        item['fail_streak'] = streak
+        if streak < 2 and item.get('status') in ('up', 'slow', 'blocked'):
+            item['flaky'] = True
+            return item, (item['status'], item.get('latency'), 0)
+    else:
+        item['fail_streak'] = 0
+        item.pop('flaky', None)
     return item, (st, lat, code)
 
 
