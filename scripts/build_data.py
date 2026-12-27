@@ -103,6 +103,23 @@ NAME_FIX = {
 
 JUNK_HEADS = re.compile(r'^(首页|主页|home|index|欢迎|官网|官方|登录|登陆)\W*$', re.I)
 
+# 首页拿不到有效描述的站，用人工写死的定位补上
+DESC_FIX = {
+    'kpkuang.one': '资源量大、更新快，播放线路多，卡了直接换线',
+    'kpkuang.fun': '资源量大、更新快，播放线路多，卡了直接换线',
+    'ddys.app': '画质高、几乎无广告，更新紧跟院线与流媒体',
+    'ddys.io': '画质高、几乎无广告，更新紧跟院线与流媒体',
+    'moovie.c2v2.com': '按情绪和类型推荐片单，适合不知道看什么的时候',
+    'zip0.com': '影视搜索与播放二合一，输入片名直接出可播线路',
+    'www.4kcz.com': '4K 片源为主，画质档位标注清楚',
+    '1234yy.cc': '综合影视站，首页有反爬守卫，浏览器直接开即可',
+    'vidhub3.top': '影视聚合站，带 Cloudflare 验证，浏览器点一下即进',
+    'jiandantv.cc': '搜片名即出线路，界面极简无干扰',
+    'baipiaozhe.ai': '用一句话描述剧情来搜片，找不到片名时特别好用',
+    'kanju.ai': 'AI 找剧，输入剧情描述返回片名与可播来源',
+    'dongpian17.com': 'AI 找片 + 片单 + 播放三合一',
+}
+
 # 继承上一轮的检测结果，避免重建时把 status 冲掉
 PREV = {}
 if os.path.exists(OUT):
@@ -148,6 +165,8 @@ if os.path.exists(csv_path):
                 desc = f'{cat_name}站点，打开即用'
             if name and (desc == name or (desc.startswith(name) and len(desc) <= len(name) + 3)):
                 desc = f'{cat_name}站点，打开即用'
+            if dom in DESC_FIX:
+                desc = DESC_FIX[dom]
             mirrors = [m for m in (r.get('mirrors') or '').split(',') if m]
             st = 'blocked' if r['code'] == '403' else 'up'
             item = {

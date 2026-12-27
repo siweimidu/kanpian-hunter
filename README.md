@@ -19,7 +19,7 @@
 <a href="LICENSE"><img src="https://img.shields.io/badge/许可-MIT-6E6D68?style=flat-square" alt="许可" /></a>
 <img src="https://img.shields.io/badge/检测-每天一次-C96442?style=flat-square" alt="检测" />
 
-<sub>最近一次全网检测：<strong>2026-12-27 14:21</strong>（北京时间）· 共 395 条可用资源</sub>
+<sub>最近一次全网检测：<strong>2026-12-27 14:22</strong>（北京时间）· 共 395 条可用资源</sub>
 
 </div>
 
@@ -71,13 +71,13 @@
 | 3 | **麦田影院** | `mtyy1.com` | 好看的电影电视剧,海量高清影视免费在线观看 | 🟢 | 0.76s |
 | 4 | **努努影院** | `nnyy.la` | 免费在线影院，高清影视无广告观看 | 🟢 | 0.56s |
 | 5 | **HDmoli** | `hdmoli.me` | 高清电影天堂 | 🟢 | 1.35s |
-| 6 | **看片狂人** | `kpkuang.one` | 在线观影站点，打开即用 | 🟢 | 0.06s |
+| 6 | **看片狂人** | `kpkuang.one` | 资源量大、更新快，播放线路多，卡了直接换线 | 🟢 | 0.06s |
 | 7 | **飞流视频** | `www.flixflop.com` | 海量、优质、高清视频免费在线观看 | 🟢 | 0.17s |
 | 8 | **茶杯虎** | `cuptgr.com` | 热门影视在线观看 | 🟢 | 0.99s |
 | 9 | **嘀嗒影视** | `didahd.xyz` | 追剧神器 | 🟢 | 0.5s |
-| 10 | **低调影视** | `ddys.app` | 在线观影站点，打开即用 | 🟢 | 0.7s |
+| 10 | **低调影视** | `ddys.app` | 画质高、几乎无广告，更新紧跟院线与流媒体 | 🟢 | 0.7s |
 | 11 | **看电影呀** | `kankanya.pro` | 影视在线站，首页带人机验证，通过后直接搜片 | 🟢 | 0.63s |
-| 12 | **简单TV** | `jiandantv.cc` | 搜片名即出线路，界面极简 | 🟢 | 1.9s |
+| 12 | **简单TV** | `jiandantv.cc` | 搜片名即出线路，界面极简无干扰 | 🟢 | 1.9s |
 | 13 | **PPnix** | `www.ppnix.com` | 在线观看电影与电视剧，界面简洁 | 🟢 | 0.16s |
 | 14 | **LIBVIO** | `www.libvio.cam` | 蓝光/4K 资源站，画质档位分得细；主域 libvio.lat，另有 .app/.pw 入口 | 🟢 | 0.33s |
 | 15 | **好好看** | `www.hhkan0.com` | Netflix 新剧与韩国电影，更新快 | 🟢 | 0.94s |
@@ -94,7 +94,7 @@
 | 站点 | 链接 | 说明 | 状态 | 响应 |
 |---|---|---|---|---|
 | bestmovies.fun | [bestmovies.fun](https://bestmovies.fun) | 在线观影站点 | 🟢 | 0.04s |
-| 看片狂人 | [kpkuang.one](https://kpkuang.one) | 在线观影站点，打开即用 | 🟢 | 0.06s |
+| 看片狂人 | [kpkuang.one](https://kpkuang.one) | 资源量大、更新快，播放线路多，卡了直接换线 | 🟢 | 0.06s |
 | Home | [filmrise.com](https://filmrise.com) | 在线观影站点，打开即用 | 🟢 | 0.07s |
 | 洛雪TV · 影视推荐 | [tv.lxyy.club](https://tv.lxyy.club) | 在线观影站点，打开即用 | 🟢 | 0.08s |
 | 易看影院- 最新电影电视剧免费观看-高清无广告在 | [www.ece8.com](https://www.ece8.com) | 线影视 | 🟢 | 0.08s |
@@ -108,7 +108,7 @@
 | PPnix | [www.ppnix.com](https://www.ppnix.com) | 在线观看电影与电视剧，界面简洁 | 🟢 | 0.16s |
 | 飞流视频 | [www.flixflop.com](https://www.flixflop.com) | 海量、优质、高清视频免费在线观看 | 🟢 | 0.17s |
 | Top Documentary Films | [topdocumentaryfilms.com](https://topdocumentaryfilms.com) | Watch Free Documentaries Online | 🟢 | 0.2s |
-| 低端影视 | [ddys.io](https://ddys.io) | 免费高清在线电影电视剧观看 | 🟢 | 0.2s |
+| 低端影视 | [ddys.io](https://ddys.io) | 画质高、几乎无广告，更新紧跟院线与流媒体 | 🟢 | 0.2s |
 | 小宝追剧 · 官方下载 | [xiaobaozhuiju.com](https://xiaobaozhuiju.com) | 在线观影站点，打开即用 | 🟢 | 0.21s |
 | 最新免费电影_热门电影在线观看_豆花电影网 | [dhvideo.cc](https://dhvideo.cc) | 最新免费电影 热门电影在线观看 豆花电影网 | 🟢 | 0.23s |
 | Just a moment | [folkstreams.net](https://folkstreams.net) | 在线观影站点，打开即用 | 🟢 | 0.24s |
@@ -117,7 +117,7 @@
 | Short of the Week | [www.shortoftheweek.com](https://www.shortoftheweek.com) | The Best Short Films | 🟢 | 0.28s |
 | 爱看电影 | [aikdy.com](https://aikdy.com) | 2025年最新电影电视剧免费在线看 | 🟢 | 0.28s |
 | Reelix | [reelix.ac](https://reelix.ac) | 电影 + 剧集 + 动漫一站式，多语言界面，字幕质量不错 | 🟢 | 0.3s |
-| 在线影视搜索与播放 | [zip0.com](https://zip0.com) | ZIP0 | 🟢 | 0.31s |
+| 在线影视搜索与播放 | [zip0.com](https://zip0.com) | 影视搜索与播放二合一，输入片名直接出可播线路 | 🟢 | 0.31s |
 | 电影FM · 观影日记 | [dianying.fm](https://dianying.fm) | 在线观影站点，打开即用 | 🟢 | 0.31s |
 | LIBVIO | [www.libvio.cam](https://www.libvio.cam) | 蓝光/4K 资源站，画质档位分得细；主域 libvio.lat，另有 .app/.pw 入口 | 🟢 | 0.33s |
 | 优视频 | [www.uvod.tv](https://www.uvod.tv) | UVOD - 首页 | 🟢 | 0.35s |
@@ -132,12 +132,12 @@
 | hkmovie.cn | [www.hkmovie.cn](https://www.hkmovie.cn) | 在线观影站点 | 🟢 | 0.53s |
 | 努努影院 | [nnyy.la](https://nnyy.la) | 免费在线影院，高清影视无广告观看 | 🟢 | 0.56s |
 | 欧乐影院 | [www.olevod.com](https://www.olevod.com) | 在线观影站点，打开即用 | 🟢 | 0.57s |
-| Moovie 影牛 | [moovie.c2v2.com](https://moovie.c2v2.com) | 发现你的下一部电影 | 🟢 | 0.61s |
+| Moovie 影牛 | [moovie.c2v2.com](https://moovie.c2v2.com) | 按情绪和类型推荐片单，适合不知道看什么的时候 | 🟢 | 0.61s |
 | 看电影呀 | [kankanya.pro](https://kankanya.pro) | 影视在线站，首页带人机验证，通过后直接搜片 | 🟢 | 0.63s |
 | 爱迪影视 | [aidi.pro](https://aidi.pro) | 在线观影站点，打开即用 | 🟢 | 0.64s |
 | 大师兄影视 | [dsxys.com](https://dsxys.com) | 官方网站 | 🟢 | 0.68s |
 | 爱努努绿色电影 | [video.ainunu.com](https://video.ainunu.com) | 在线观影站点，打开即用 | 🟢 | 0.69s |
-| 低调影视 | [ddys.app](https://ddys.app) | 在线观影站点，打开即用 | 🟢 | 0.7s |
+| 低调影视 | [ddys.app](https://ddys.app) | 画质高、几乎无广告，更新紧跟院线与流媒体 | 🟢 | 0.7s |
 | 爱迪影视 | [adys.pro](https://adys.pro) | 在线观影站点，打开即用 | 🟢 | 0.7s |
 | 片库 | [4k01.pianku.online](https://4k01.pianku.online) | 在线观影站点，打开即用 | 🟢 | 0.71s |
 | 宅男影视 | [zndy.top](https://zndy.top) | 极简版 | 🟢 | 0.73s |
@@ -172,14 +172,14 @@
 | 悟空视频 | [www.wukongshipin.com](https://www.wukongshipin.com) | 免费在线影视搜索平台，海量高清资源每日更新 | 🟢 | 1.33s |
 | HDmoli | [hdmoli.me](https://hdmoli.me) | 高清电影天堂 | 🟢 | 1.35s |
 | ZRF.ME 影视 | [ys.zrfme.com](https://ys.zrfme.com) | 在线观影站点，打开即用 | 🟢 | 1.87s |
-| 简单TV | [jiandantv.cc](https://jiandantv.cc) | 搜片名即出线路，界面极简 | 🟢 | 1.9s |
+| 简单TV | [jiandantv.cc](https://jiandantv.cc) | 搜片名即出线路，界面极简无干扰 | 🟢 | 1.9s |
 | 金牌影院_免费在线播放_高清全集_电影网站_在线 | [vv3nwjk.com](https://vv3nwjk.com) | 金牌影院 免费在线播放 高清全集 电影网站 在线视频 | 🟢 | 2.01s |
 | 极光影视_免费在线播放_高清全集_电影网站_在线 | [hellociqryx6e.com](https://hellociqryx6e.com) | 极光影视 免费在线播放 高清全集 电影网站 在线视频 | 🟢 | 2.4s |
 | 发现TV | [faxiantv.cc](https://faxiantv.cc) | 免费在线影视搜索与观看平台 | 🟢 | 2.55s |
 | 爱电影_免费在线播放_高清全集_电影网站_在线视 | [kuhh4jo.com](https://kuhh4jo.com) | 爱电影 免费在线播放 高清全集 电影网站 在线视频 | 🟡 | 3.2s |
 | 界影视_免费在线播放_高清全集_电影网站_在线视 | [www.hkybqufgh.com](https://www.hkybqufgh.com) | 界影视 免费在线播放 高清全集 电影网站 在线视频 | 🟡 | 4.75s |
-| 1234影视 | [1234yy.cc](https://1234yy.cc) | 影视站，首页有 JS 反爬守卫，浏览器直接打开正常 | 🟡 | 9.15s |
-| VidHub | [vidhub3.top](https://vidhub3.top) | 影视聚合站，带 Cloudflare 验证 | 🟠 | 0.06s |
+| 1234影视 | [1234yy.cc](https://1234yy.cc) | 综合影视站，首页有反爬守卫，浏览器直接开即可 | 🟡 | 9.15s |
+| VidHub | [vidhub3.top](https://vidhub3.top) | 影视聚合站，带 Cloudflare 验证，浏览器点一下即进 | 🟠 | 0.06s |
 | Movieffm電影線上看 | [www.mvffm.net](https://www.mvffm.net) | 首頁 | 🟠 | 0.07s |
 | Attention Required! | [4kfabuye.top](https://4kfabuye.top) | Cloudflare | 🟠 | 0.07s |
 | Just a moment... | [momovod.app](https://momovod.app) | 在线观影站点，打开即用 | 🟠 | 0.07s |
@@ -187,7 +187,7 @@
 | Just a moment... | [tmvod.com](https://tmvod.com) | 在线观影站点，打开即用 | 🟠 | 0.08s |
 | Just a moment... | [www.wo4k.com](https://www.wo4k.com) | 在线观影站点，打开即用 | 🟠 | 0.08s |
 | cz4k.com | [www.cz4k.com](https://www.cz4k.com) | 在线观影站点 | 🟠 | 0.29s |
-| 4kcz.com | [www.4kcz.com](https://www.4kcz.com) | 在线观影站点 | 🟠 | 0.56s |
+| 4kcz.com | [www.4kcz.com](https://www.4kcz.com) | 4K 片源为主，画质档位标注清楚 | 🟠 | 0.56s |
 | appmovie.art | [www.appmovie.art](https://www.appmovie.art) | 在线观影站点 | 🟠 | 0.63s |
 | czzymovie.com | [www.czzymovie.com](https://www.czzymovie.com) | 在线观影站点 | 🟠 | 0.78s |
 | 4kcz.com | [4kcz.com](https://4kcz.com) | 在线观影站点 | 🟠 | 0.8s |
@@ -533,9 +533,9 @@
 
 | 站点 | 链接 | 说明 | 状态 | 响应 |
 |---|---|---|---|---|
-| 搜剧AI | [baipiaozhe.ai](https://baipiaozhe.ai) | souju.ai - AI影视搜索与内容发现 | 🟠 | 0.29s |
+| 搜剧AI | [baipiaozhe.ai](https://baipiaozhe.ai) | 用一句话描述剧情来搜片，找不到片名时特别好用 | 🟠 | 0.29s |
 | 懂片AI | [dongpian17.com](https://dongpian17.com) | AI 找片 + 片单 + 播放三合一 | 🟠 | 0.44s |
-| 看剧AI | [kanju.ai](https://kanju.ai) | AI找片站点，打开即用 | 🟠 | 0.58s |
+| 看剧AI | [kanju.ai](https://kanju.ai) | AI 找剧，输入剧情描述返回片名与可播来源 | 🟠 | 0.58s |
 
 ## 采集与自建
 
