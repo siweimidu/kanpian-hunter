@@ -8,6 +8,8 @@ on:
 
 permissions:
   contents: write
+  pages: write
+  id-token: write
 
 concurrency:
   group: daily-check
@@ -46,3 +48,17 @@ jobs:
             git commit -m "chore(check): 每日可用性巡检 $(date -u +%Y-%m-%d)"
             git push
           fi
+
+      # GITHUB_TOKEN 推送的 commit 不会触发其他 workflow，
+      # 所以这里直接把页面部署掉，保证前端数据与检测结果同步
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+
+      - name: Deploy Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
