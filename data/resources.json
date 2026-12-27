@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T05:49:39Z",
+ "generated_at": "2026-12-27T05:55:26Z",
  "total": 403,
  "categories": [
   {
@@ -108,12 +108,13 @@
    "desc": "Watch Free Movies & TV Series in HD (Official)",
    "tags": [],
    "mirrors": [],
-   "status": "slow",
-   "latency": 3.63,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.16,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": true,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "archive.org",
@@ -123,12 +124,13 @@
    "desc": "l Library of Free & Borrowable Texts, Movies, Music &…",
    "tags": [],
    "mirrors": [],
-   "status": "slow",
-   "latency": 3.94,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.15,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.ondemandchina.com",
@@ -138,12 +140,13 @@
    "desc": "ODC影视 OnDemandChina - 在线视频网站 - 海外正版高清在线观看",
    "tags": [],
    "mirrors": [],
-   "status": "slow",
-   "latency": 3.44,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.16,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "fawesome.tv",
@@ -153,12 +156,13 @@
    "desc": "Watch Free Movies & TV Shows Online Free Streaming…",
    "tags": [],
    "mirrors": [],
-   "status": "slow",
-   "latency": 3.24,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.29,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.free-moviess.xyz",
@@ -168,12 +172,13 @@
    "desc": "正版免费站点",
    "tags": [],
    "mirrors": [],
-   "status": "slow",
-   "latency": 3.17,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.18,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "watch.shout-tv.com",
@@ -183,12 +188,13 @@
    "desc": "正版免费站点，打开即用",
    "tags": [],
    "mirrors": [],
-   "status": "slow",
-   "latency": 4.01,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.65,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "vumeto.live",
@@ -198,12 +204,13 @@
    "desc": "— Anime, Movies & TV Shows",
    "tags": [],
    "mirrors": [],
-   "status": "slow",
-   "latency": 4.05,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.53,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "filmzie.com",
@@ -213,12 +220,13 @@
    "desc": "quality movie & TV shows free streaming.",
    "tags": [],
    "mirrors": [],
-   "status": "slow",
-   "latency": 4.9,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 1.44,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.tvchinese.net",
@@ -228,12 +236,13 @@
    "desc": "watch China TV channel, CCTV live free online in the…",
    "tags": [],
    "mirrors": [],
-   "status": "slow",
-   "latency": 3.38,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.18,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "watch.plex.tv",
@@ -243,12 +252,13 @@
    "desc": "Watch Movies and TV Shows Free Online - Plex",
    "tags": [],
    "mirrors": [],
-   "status": "slow",
-   "latency": 4.41,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.21,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "efilm.online",
@@ -258,12 +268,13 @@
    "desc": "正版免费站点",
    "tags": [],
    "mirrors": [],
-   "status": "slow",
-   "latency": 5.23,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 1.08,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.viki.com",
@@ -274,11 +285,12 @@
    "tags": [],
    "mirrors": [],
    "status": "up",
-   "latency": 2.53,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.16,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "reelix.ac",
@@ -293,11 +305,12 @@
    ],
    "mirrors": [],
    "status": "up",
-   "latency": 2.61,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.18,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": true,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "mtyy1.com",
@@ -316,11 +329,12 @@
     "www.mtyy1.com"
    ],
    "status": "up",
-   "latency": 2.57,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.59,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": true,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "nnyy.la",
@@ -333,12 +347,13 @@
     "免费"
    ],
    "mirrors": [],
-   "status": "slow",
-   "latency": 4.64,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.81,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": true,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "tianshang.cc",
@@ -351,12 +366,13 @@
     "免费"
    ],
    "mirrors": [],
-   "status": "down",
-   "latency": null,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.68,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 0
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "weishitv.xyz",
@@ -367,11 +383,12 @@
    "tags": [],
    "mirrors": [],
    "status": "up",
-   "latency": 2.46,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.29,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "hdmoli.me",
@@ -383,12 +400,13 @@
    "mirrors": [
     "www.hdmoli.me"
    ],
-   "status": "slow",
-   "latency": 4.12,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.85,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": true,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "diekawang.com",
@@ -400,12 +418,13 @@
    "mirrors": [
     "www.diekawang.com"
    ],
-   "status": "slow",
-   "latency": 3.2,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "blocked",
+   "latency": 1.52,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 403,
+   "fail_streak": 0
   },
   {
    "id": "4k01.pianku.online",
@@ -417,12 +436,13 @@
     "4K"
    ],
    "mirrors": [],
-   "status": "slow",
-   "latency": 3.16,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.23,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "kpkuang.one",
@@ -436,12 +456,13 @@
     "www.kpkuang.fun",
     "www.kpkuang.one"
    ],
-   "status": "slow",
-   "latency": 3.15,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.07,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": true,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "sysub.com",
@@ -451,12 +472,13 @@
    "desc": "与您共享全球影视经典",
    "tags": [],
    "mirrors": [],
-   "status": "slow",
-   "latency": 3.79,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 1.09,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.flixflop.com",
@@ -469,11 +491,12 @@
    ],
    "mirrors": [],
    "status": "up",
-   "latency": 2.28,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.09,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": true,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.yingshiso.top",
@@ -483,12 +506,13 @@
    "desc": "在线观影站点，打开即用",
    "tags": [],
    "mirrors": [],
-   "status": "slow",
-   "latency": 3.25,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.73,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "cuptgr.com",
@@ -499,11 +523,12 @@
    "tags": [],
    "mirrors": [],
    "status": "up",
-   "latency": 2.84,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 1.03,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": true,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.hkmovie.cn",
@@ -513,12 +538,13 @@
    "desc": "在线观影站点",
    "tags": [],
    "mirrors": [],
-   "status": "down",
-   "latency": null,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.53,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 0
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.ncat21.com",
@@ -537,12 +563,13 @@
     "www.ncat26.com",
     "www.ncat30.com"
    ],
-   "status": "slow",
-   "latency": 3.14,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 1.27,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "haopianwang.com",
@@ -555,11 +582,12 @@
    ],
    "mirrors": [],
    "status": "up",
-   "latency": 2.94,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.5,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "tv.lxyy.club",
@@ -569,12 +597,13 @@
    "desc": "在线观影站点，打开即用",
    "tags": [],
    "mirrors": [],
-   "status": "slow",
-   "latency": 3.38,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.05,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "didahd.xyz",
@@ -587,11 +616,12 @@
     "www.didahd.xyz"
    ],
    "status": "up",
-   "latency": 2.92,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.12,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": true,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.wmlia.com",
@@ -605,11 +635,12 @@
    ],
    "mirrors": [],
    "status": "up",
-   "latency": 2.71,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.57,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "dramasq.cc",
@@ -621,10 +652,12 @@
    "mirrors": [],
    "status": "slow",
    "latency": 3.85,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 0,
+   "fail_streak": 1,
+   "flaky": true
   },
   {
    "id": "ddys.app",
@@ -635,11 +668,12 @@
    "tags": [],
    "mirrors": [],
    "status": "up",
-   "latency": 2.94,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.55,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": true,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "cctv.bi8bo.cyou",
@@ -651,12 +685,13 @@
     "免费"
    ],
    "mirrors": [],
-   "status": "slow",
-   "latency": 3.43,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.37,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "zip0.com",
@@ -667,11 +702,12 @@
    "tags": [],
    "mirrors": [],
    "status": "up",
-   "latency": 2.75,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.14,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "kankanya.pro",
@@ -681,12 +717,13 @@
    "desc": "影视在线站，首页带人机验证，通过后直接搜片",
    "tags": [],
    "mirrors": [],
-   "status": "down",
-   "latency": null,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.63,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": true,
-   "http_code": 0
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.keke1.app",
@@ -703,12 +740,13 @@
     "www.kkys02.com",
     "www.kkys14.com"
    ],
-   "status": "slow",
-   "latency": 3.93,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.96,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "1234yy.cc",
@@ -718,12 +756,13 @@
    "desc": "影视站，首页有 JS 反爬守卫，浏览器直接打开正常",
    "tags": [],
    "mirrors": [],
-   "status": "slow",
-   "latency": 3.39,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.76,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.kxyes.com",
@@ -738,11 +777,12 @@
     "www.wokanxi.com"
    ],
    "status": "up",
-   "latency": 2.93,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.54,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "zbk123.com",
@@ -758,12 +798,13 @@
    "mirrors": [
     "www.zbk123.com"
    ],
-   "status": "slow",
-   "latency": 4.72,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.19,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "ppxzy.top",
@@ -773,12 +814,13 @@
    "desc": "愿所有影视都能与你不期而遇",
    "tags": [],
    "mirrors": [],
-   "status": "slow",
-   "latency": 4.52,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.77,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "best.i8k.tv",
@@ -789,11 +831,12 @@
    "tags": [],
    "mirrors": [],
    "status": "up",
-   "latency": 2.92,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.43,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "bestfreemovies.org",
@@ -804,11 +847,12 @@
    "tags": [],
    "mirrors": [],
    "status": "up",
-   "latency": 2.65,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.08,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "faxiantv.cc",
@@ -821,11 +865,12 @@
    ],
    "mirrors": [],
    "status": "up",
-   "latency": 2.75,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.65,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "video.ainunu.com",
@@ -836,11 +881,12 @@
    "tags": [],
    "mirrors": [],
    "status": "up",
-   "latency": 2.66,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.5,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "jiandantv.cc",
@@ -850,12 +896,13 @@
    "desc": "搜片名即出线路，界面极简",
    "tags": [],
    "mirrors": [],
-   "status": "slow",
-   "latency": 3.23,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.97,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": true,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.6v520.com",
@@ -867,12 +914,13 @@
     "免费"
    ],
    "mirrors": [],
-   "status": "slow",
-   "latency": 4.16,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.74,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.uvod.tv",
@@ -883,11 +931,12 @@
    "tags": [],
    "mirrors": [],
    "status": "up",
-   "latency": 2.32,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.45,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.ikanju.cc",
@@ -898,11 +947,12 @@
    "tags": [],
    "mirrors": [],
    "status": "up",
-   "latency": 2.87,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.66,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "adys.me",
@@ -912,12 +962,13 @@
    "desc": "在线观影站点，打开即用",
    "tags": [],
    "mirrors": [],
-   "status": "slow",
-   "latency": 3.1,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 1.13,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "adys.pro",
@@ -927,12 +978,13 @@
    "desc": "在线观影站点，打开即用",
    "tags": [],
    "mirrors": [],
-   "status": "slow",
-   "latency": 3.0,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.53,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "gazes.store",
@@ -944,12 +996,13 @@
     "免费"
    ],
    "mirrors": [],
-   "status": "slow",
-   "latency": 3.18,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 1.57,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.renren.pro",
@@ -961,10 +1014,11 @@
    "mirrors": [],
    "status": "down",
    "latency": null,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 0
+   "http_code": 0,
+   "fail_streak": 1
   },
   {
    "id": "www.laisd.com",
@@ -977,11 +1031,12 @@
    ],
    "mirrors": [],
    "status": "up",
-   "latency": 2.1,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.13,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "hellociqryx6e.com",
@@ -993,12 +1048,13 @@
     "免费"
    ],
    "mirrors": [],
-   "status": "slow",
-   "latency": 4.08,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 2.22,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "kuhh4jo.com",
@@ -1011,11 +1067,12 @@
    ],
    "mirrors": [],
    "status": "slow",
-   "latency": 4.42,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 3.22,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.olevod.com",
@@ -1026,11 +1083,12 @@
    "tags": [],
    "mirrors": [],
    "status": "up",
-   "latency": 2.51,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.66,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.shortoftheweek.com",
@@ -1040,12 +1098,13 @@
    "desc": "The Best Short Films",
    "tags": [],
    "mirrors": [],
-   "status": "slow",
-   "latency": 3.28,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.42,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.vcinema.cn",
@@ -1056,11 +1115,12 @@
    "tags": [],
    "mirrors": [],
    "status": "up",
-   "latency": 0.86,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.72,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.ece8.com",
@@ -1074,11 +1134,12 @@
    ],
    "mirrors": [],
    "status": "up",
-   "latency": 2.41,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.24,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "filmrise.com",
@@ -1089,11 +1150,12 @@
    "tags": [],
    "mirrors": [],
    "status": "up",
-   "latency": 2.78,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.23,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "fktv.me",
@@ -1106,11 +1168,12 @@
    ],
    "mirrors": [],
    "status": "up",
-   "latency": 2.77,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.44,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "tv6.cc",
@@ -1123,11 +1186,12 @@
    ],
    "mirrors": [],
    "status": "up",
-   "latency": 2.52,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.15,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "bbibi.cc",
@@ -1139,12 +1203,13 @@
     "4K"
    ],
    "mirrors": [],
-   "status": "slow",
-   "latency": 4.19,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.61,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "dahuangya.cc",
@@ -1157,11 +1222,12 @@
    ],
    "mirrors": [],
    "status": "up",
-   "latency": 2.79,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.68,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "documentaryheaven.com",
@@ -1172,11 +1238,12 @@
    "tags": [],
    "mirrors": [],
    "status": "up",
-   "latency": 2.83,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.37,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.ppnix.com",
@@ -1187,11 +1254,12 @@
    "tags": [],
    "mirrors": [],
    "status": "up",
-   "latency": 2.0,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.22,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": true,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.mddcloud.com.cn",
@@ -1203,12 +1271,13 @@
     "港剧"
    ],
    "mirrors": [],
-   "status": "up",
-   "latency": 0.56,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "blocked",
+   "latency": 0.91,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 403,
+   "fail_streak": 0
   },
   {
    "id": "freemoviescinema.com",
@@ -1218,12 +1287,13 @@
    "desc": "ies Archive - Free Movies Cinema",
    "tags": [],
    "mirrors": [],
-   "status": "slow",
-   "latency": 3.01,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 1.15,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.9tvs.com",
@@ -1233,12 +1303,13 @@
    "desc": "影视在线观看",
    "tags": [],
    "mirrors": [],
-   "status": "slow",
-   "latency": 3.6,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.83,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "dhvideo.cc",
@@ -1250,12 +1321,13 @@
     "免费"
    ],
    "mirrors": [],
-   "status": "slow",
-   "latency": 3.13,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 1.17,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "treehousesub.com",
@@ -1267,10 +1339,12 @@
    "mirrors": [],
    "status": "up",
    "latency": 0.6,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 0,
+   "fail_streak": 1,
+   "flaky": true
   },
   {
    "id": "www.wukongshipin.com",
@@ -1282,12 +1356,13 @@
     "免费"
    ],
    "mirrors": [],
-   "status": "slow",
-   "latency": 4.26,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 1.14,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "aikdy.com",
@@ -1300,11 +1375,12 @@
    ],
    "mirrors": [],
    "status": "up",
-   "latency": 2.76,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.23,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.bbibb.top",
@@ -1316,12 +1392,13 @@
     "4K"
    ],
    "mirrors": [],
-   "status": "slow",
-   "latency": 4.54,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.63,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.bbibi.cc",
@@ -1333,12 +1410,13 @@
     "4K"
    ],
    "mirrors": [],
-   "status": "slow",
-   "latency": 5.42,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.63,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "vv3nwjk.com",
@@ -1351,11 +1429,12 @@
    ],
    "mirrors": [],
    "status": "slow",
-   "latency": 4.14,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 3.2,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "topdocumentaryfilms.com",
@@ -1365,12 +1444,13 @@
    "desc": "Watch Free Documentaries Online",
    "tags": [],
    "mirrors": [],
-   "status": "slow",
-   "latency": 3.38,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.34,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "ys.zrfme.com",
@@ -1380,12 +1460,13 @@
    "desc": "在线观影站点，打开即用",
    "tags": [],
    "mirrors": [],
-   "status": "slow",
-   "latency": 5.42,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 1.38,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.libvio.cam",
@@ -1398,12 +1479,13 @@
     "蓝光"
    ],
    "mirrors": [],
-   "status": "slow",
-   "latency": 3.36,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.26,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": true,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.hhkan2.com",
@@ -1417,12 +1499,13 @@
     "免费"
    ],
    "mirrors": [],
-   "status": "slow",
-   "latency": 4.26,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 1.07,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.hhkan0.com",
@@ -1435,12 +1518,13 @@
     "韩剧"
    ],
    "mirrors": [],
-   "status": "slow",
-   "latency": 3.3,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 1.28,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": true,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "bestmovies.fun",
@@ -1451,11 +1535,12 @@
    "tags": [],
    "mirrors": [],
    "status": "up",
-   "latency": 2.78,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.17,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "zndy.top",
@@ -1465,12 +1550,13 @@
    "desc": "极简版",
    "tags": [],
    "mirrors": [],
-   "status": "down",
-   "latency": null,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.65,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 0
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "dsxys.com",
@@ -1482,12 +1568,13 @@
    "mirrors": [
     "dsxys.pro"
    ],
-   "status": "slow",
-   "latency": 3.18,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.5,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "moovie.c2v2.com",
@@ -1498,11 +1585,12 @@
    "tags": [],
    "mirrors": [],
    "status": "up",
-   "latency": 2.57,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.34,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "xiaobaozhuiju.com",
@@ -1512,12 +1600,13 @@
    "desc": "在线观影站点，打开即用",
    "tags": [],
    "mirrors": [],
-   "status": "slow",
-   "latency": 3.17,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.17,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.hkybqufgh.com",
@@ -1530,11 +1619,12 @@
    ],
    "mirrors": [],
    "status": "slow",
-   "latency": 5.25,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 3.3,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "dianying.fm",
@@ -1545,11 +1635,12 @@
    "tags": [],
    "mirrors": [],
    "status": "up",
-   "latency": 2.27,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.27,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "tv.xn--yhqu5zs87a.top",
@@ -1560,11 +1651,12 @@
    "tags": [],
    "mirrors": [],
    "status": "up",
-   "latency": 2.67,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.17,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.duse0.com",
@@ -1579,11 +1671,12 @@
    ],
    "mirrors": [],
    "status": "up",
-   "latency": 2.92,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 1.4,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "aidi.pro",
@@ -1593,12 +1686,13 @@
    "desc": "在线观影站点，打开即用",
    "tags": [],
    "mirrors": [],
-   "status": "slow",
-   "latency": 3.14,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 1.09,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "dduotv01.top",
@@ -1609,11 +1703,12 @@
    "tags": [],
    "mirrors": [],
    "status": "up",
-   "latency": 2.54,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.19,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "t-rex.tzfile.com",
@@ -1624,11 +1719,12 @@
    "tags": [],
    "mirrors": [],
    "status": "up",
-   "latency": 2.8,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.29,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.moviesubtitles.org",
@@ -1641,11 +1737,12 @@
    ],
    "mirrors": [],
    "status": "up",
-   "latency": 2.67,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.74,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.mvffm.net",
@@ -1656,11 +1753,12 @@
    "tags": [],
    "mirrors": [],
    "status": "blocked",
-   "latency": 2.42,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.08,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 403
+   "http_code": 403,
+   "fail_streak": 0
   },
   {
    "id": "leisidianying.com",
@@ -1671,11 +1769,12 @@
    "tags": [],
    "mirrors": [],
    "status": "up",
-   "latency": 2.53,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.11,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.holesfly.xyz",
@@ -1685,12 +1784,13 @@
    "desc": "mHole · HoleSafe",
    "tags": [],
    "mirrors": [],
-   "status": "slow",
-   "latency": 3.73,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.74,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.dushe9.app",
@@ -1705,11 +1805,12 @@
    ],
    "mirrors": [],
    "status": "up",
-   "latency": 2.58,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.84,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "ddys.io",
@@ -1722,11 +1823,12 @@
    ],
    "mirrors": [],
    "status": "up",
-   "latency": 2.79,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.23,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "4kzn.com",
@@ -1738,12 +1840,13 @@
     "4K"
    ],
    "mirrors": [],
-   "status": "slow",
-   "latency": 3.4,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.87,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.4kvm.com",
@@ -1757,10 +1860,12 @@
    "mirrors": [],
    "status": "slow",
    "latency": 3.07,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 0,
+   "fail_streak": 1,
+   "flaky": true
   },
   {
    "id": "4kfabuye.top",
@@ -1773,11 +1878,12 @@
    ],
    "mirrors": [],
    "status": "blocked",
-   "latency": 2.57,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.07,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 403
+   "http_code": 403,
+   "fail_streak": 0
   },
   {
    "id": "ucvod.com",
@@ -1787,12 +1893,13 @@
    "desc": "在线观影站点，打开即用",
    "tags": [],
    "mirrors": [],
-   "status": "blocked",
-   "latency": 2.64,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.13,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 403
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "tmvod.com",
@@ -1803,11 +1910,12 @@
    "tags": [],
    "mirrors": [],
    "status": "blocked",
-   "latency": 2.59,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.1,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 403
+   "http_code": 403,
+   "fail_streak": 0
   },
   {
    "id": "vidhub3.top",
@@ -1818,11 +1926,12 @@
    "tags": [],
    "mirrors": [],
    "status": "blocked",
-   "latency": 1.84,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.09,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 403
+   "http_code": 403,
+   "fail_streak": 0
   },
   {
    "id": "4kcz.com",
@@ -1835,11 +1944,12 @@
    ],
    "mirrors": [],
    "status": "blocked",
-   "latency": 4.15,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.39,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 403
+   "http_code": 403,
+   "fail_streak": 0
   },
   {
    "id": "www.wo4k.com",
@@ -1852,11 +1962,12 @@
    ],
    "mirrors": [],
    "status": "blocked",
-   "latency": 2.41,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.1,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 403
+   "http_code": 403,
+   "fail_streak": 0
   },
   {
    "id": "folkstreams.net",
@@ -1866,12 +1977,13 @@
    "desc": "在线观影站点，打开即用",
    "tags": [],
    "mirrors": [],
-   "status": "slow",
-   "latency": 5.8,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.58,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.cz4k.com",
@@ -1884,11 +1996,12 @@
    ],
    "mirrors": [],
    "status": "blocked",
-   "latency": 2.68,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.16,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 403
+   "http_code": 403,
+   "fail_streak": 0
   },
   {
    "id": "www.novipnoad.ca",
@@ -1901,11 +2014,12 @@
    ],
    "mirrors": [],
    "status": "blocked",
-   "latency": 3.57,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 1.06,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 403
+   "http_code": 403,
+   "fail_streak": 0
   },
   {
    "id": "momovod.app",
@@ -1916,11 +2030,12 @@
    "tags": [],
    "mirrors": [],
    "status": "blocked",
-   "latency": 2.42,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.12,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 403
+   "http_code": 403,
+   "fail_streak": 0
   },
   {
    "id": "www.aniwatch.top",
@@ -1931,11 +2046,12 @@
    "tags": [],
    "mirrors": [],
    "status": "up",
-   "latency": 2.36,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.14,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "7movies.la",
@@ -1946,11 +2062,12 @@
    "tags": [],
    "mirrors": [],
    "status": "blocked",
-   "latency": 2.97,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.08,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 403
+   "http_code": 403,
+   "fail_streak": 0
   },
   {
    "id": "www.czzymovie.com",
@@ -1961,11 +2078,12 @@
    "tags": [],
    "mirrors": [],
    "status": "blocked",
-   "latency": 3.78,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.49,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 403
+   "http_code": 403,
+   "fail_streak": 0
   },
   {
    "id": "www.appmovie.art",
@@ -1976,11 +2094,12 @@
    "tags": [],
    "mirrors": [],
    "status": "up",
-   "latency": 2.84,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.45,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.4kcz.com",
@@ -1993,11 +2112,12 @@
    ],
    "mirrors": [],
    "status": "blocked",
-   "latency": 3.67,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.45,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 403
+   "http_code": 403,
+   "fail_streak": 0
   },
   {
    "id": "xifanys.com",
@@ -2014,12 +2134,13 @@
    "mirrors": [
     "www.xifanys.com"
    ],
-   "status": "slow",
-   "latency": 5.08,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 2.8,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "darkvod.com",
@@ -2032,11 +2153,12 @@
    ],
    "mirrors": [],
    "status": "up",
-   "latency": 2.53,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.6,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "pandflix.com",
@@ -2053,11 +2175,12 @@
    ],
    "mirrors": [],
    "status": "up",
-   "latency": 2.56,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.22,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "imtlink.com",
@@ -2071,12 +2194,13 @@
    "mirrors": [
     "www.imtlink.com"
    ],
-   "status": "slow",
-   "latency": 3.13,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.64,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.ysxq.cc",
@@ -2088,12 +2212,13 @@
     "短剧"
    ],
    "mirrors": [],
-   "status": "slow",
-   "latency": 3.36,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 1.15,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": true,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.sypfjy.com",
@@ -2105,12 +2230,13 @@
     "短剧"
    ],
    "mirrors": [],
-   "status": "slow",
-   "latency": 3.0,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.64,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.oleov.com",
@@ -2127,11 +2253,12 @@
    ],
    "mirrors": [],
    "status": "up",
-   "latency": 2.63,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.27,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.languangdy.com",
@@ -2147,11 +2274,12 @@
    ],
    "mirrors": [],
    "status": "up",
-   "latency": 2.33,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.12,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "uulook.top",
@@ -2165,11 +2293,12 @@
    ],
    "mirrors": [],
    "status": "up",
-   "latency": 2.48,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.11,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "yingxivod.com",
@@ -2186,11 +2315,12 @@
    ],
    "mirrors": [],
    "status": "slow",
-   "latency": 9.25,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 5.64,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "kdrama-vault.surge.sh",
@@ -2201,11 +2331,12 @@
    "tags": [],
    "mirrors": [],
    "status": "up",
-   "latency": 2.71,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.82,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "yingshi.hezidh.com",
@@ -2218,11 +2349,12 @@
    ],
    "mirrors": [],
    "status": "up",
-   "latency": 2.93,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.67,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "ddmf.net",
@@ -2234,12 +2366,13 @@
     "免费"
    ],
    "mirrors": [],
-   "status": "slow",
-   "latency": 4.24,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 2.22,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "nbyy.tv",
@@ -2251,12 +2384,13 @@
     "无广告"
    ],
    "mirrors": [],
-   "status": "slow",
-   "latency": 4.0,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 1.22,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "mj2046.com",
@@ -2269,11 +2403,12 @@
    ],
    "mirrors": [],
    "status": "up",
-   "latency": 2.38,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.1,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.fanxinzhui.com",
@@ -2286,12 +2421,13 @@
     "动漫"
    ],
    "mirrors": [],
-   "status": "slow",
-   "latency": 3.0,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.24,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.nbyy.cc",
@@ -2302,11 +2438,12 @@
    "tags": [],
    "mirrors": [],
    "status": "up",
-   "latency": 2.37,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.19,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": true,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "waijumi.xyz",
@@ -2320,12 +2457,13 @@
     "日剧"
    ],
    "mirrors": [],
-   "status": "slow",
-   "latency": 3.8,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.07,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": true,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.chaospace.xyz",
@@ -2339,12 +2477,13 @@
     "字幕"
    ],
    "mirrors": [],
-   "status": "slow",
-   "latency": 5.12,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 1.61,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.bttwoo.com",
@@ -2360,12 +2499,13 @@
     "磁力"
    ],
    "mirrors": [],
-   "status": "slow",
-   "latency": 4.08,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.71,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.btsj6.com",
@@ -2378,12 +2518,13 @@
     "磁力"
    ],
    "mirrors": [],
-   "status": "slow",
-   "latency": 4.64,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 1.34,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.waha.cc",
@@ -2396,12 +2537,13 @@
     "美剧"
    ],
    "mirrors": [],
-   "status": "slow",
-   "latency": 3.73,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 1.03,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "4kvm.tv",
@@ -2421,11 +2563,12 @@
     "www.4kvm.cc"
    ],
    "status": "up",
-   "latency": 2.88,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.46,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "youzisp.tv",
@@ -2438,11 +2581,12 @@
     "www.youzisp.tv"
    ],
    "status": "up",
-   "latency": 2.93,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.45,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.oleol.com",
@@ -2457,11 +2601,12 @@
    ],
    "mirrors": [],
    "status": "up",
-   "latency": 2.27,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.26,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "hanjudada.com",
@@ -2474,11 +2619,12 @@
    ],
    "mirrors": [],
    "status": "up",
-   "latency": 2.88,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.36,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.mjf2020.com",
@@ -2492,12 +2638,13 @@
     "磁力"
    ],
    "mirrors": [],
-   "status": "slow",
-   "latency": 3.34,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.86,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "meijuwo.cc",
@@ -2511,11 +2658,12 @@
    ],
    "mirrors": [],
    "status": "blocked",
-   "latency": 2.6,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.07,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 403
+   "http_code": 403,
+   "fail_streak": 0
   },
   {
    "id": "kumi.cn",
@@ -2528,11 +2676,12 @@
     "www.kumi.cn"
    ],
    "status": "up",
-   "latency": 0.64,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 1.09,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "ebb.io",
@@ -2545,11 +2694,12 @@
    ],
    "mirrors": [],
    "status": "up",
-   "latency": 2.94,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.74,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": true,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "kazumi.app",
@@ -2562,11 +2712,12 @@
    ],
    "mirrors": [],
    "status": "up",
-   "latency": 2.66,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.19,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "anibt.net",
@@ -2581,11 +2732,12 @@
    ],
    "mirrors": [],
    "status": "up",
-   "latency": 1.94,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.08,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "animeko.org",
@@ -2598,11 +2750,12 @@
    ],
    "mirrors": [],
    "status": "up",
-   "latency": 2.27,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.09,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "sakuras.me",
@@ -2617,11 +2770,12 @@
    ],
    "mirrors": [],
    "status": "up",
-   "latency": 2.38,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.49,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": true,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.2cycd.com",
@@ -2636,12 +2790,13 @@
    "mirrors": [
     "2cycd.com"
    ],
-   "status": "slow",
-   "latency": 3.39,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.24,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.iq.com",
@@ -2654,11 +2809,12 @@
    ],
    "mirrors": [],
    "status": "up",
-   "latency": 2.88,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.55,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "uzan.tv",
@@ -2672,12 +2828,13 @@
     "免费"
    ],
    "mirrors": [],
-   "status": "slow",
-   "latency": 3.4,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.24,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "hmgdm.com",
@@ -2690,12 +2847,13 @@
     "二次元"
    ],
    "mirrors": [],
-   "status": "slow",
-   "latency": 3.34,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.62,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "antoc.cn",
@@ -2710,12 +2868,13 @@
    "mirrors": [
     "www.antoc.cn"
    ],
-   "status": "slow",
-   "latency": 4.07,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.67,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "7sefun.top",
@@ -2730,13 +2889,13 @@
    "mirrors": [
     "www.7sefun.top"
    ],
-   "status": "slow",
-   "latency": 6.88,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.72,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
    "http_code": 200,
-   "via_proxy": true
+   "fail_streak": 0
   },
   {
    "id": "qkan8.com",
@@ -2754,11 +2913,12 @@
     "www.qkan8.com"
    ],
    "status": "blocked",
-   "latency": 2.22,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.08,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 403
+   "http_code": 403,
+   "fail_streak": 0
   },
   {
    "id": "dongmandaohang.sodanav.com",
@@ -2773,11 +2933,12 @@
    ],
    "mirrors": [],
    "status": "up",
-   "latency": 2.82,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.62,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "dongmanhi.com",
@@ -2792,12 +2953,13 @@
    "mirrors": [
     "www.dongmanhi.com"
    ],
-   "status": "slow",
-   "latency": 3.14,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.58,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.36dm.org",
@@ -2811,11 +2973,12 @@
    ],
    "mirrors": [],
    "status": "up",
-   "latency": 2.5,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.55,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "dm84.tv",
@@ -2832,11 +2995,12 @@
     "dmbus.cc"
    ],
    "status": "up",
-   "latency": 2.61,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.79,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "yhdmoe.com",
@@ -2850,11 +3014,12 @@
    ],
    "mirrors": [],
    "status": "up",
-   "latency": 2.74,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.16,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "dongmanhuayuan.com",
@@ -2871,11 +3036,12 @@
     "www.dongmanhuayuan.com"
    ],
    "status": "up",
-   "latency": 2.99,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 1.0,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "tsdm.cc",
@@ -2889,11 +3055,12 @@
    ],
    "mirrors": [],
    "status": "up",
-   "latency": 2.51,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.17,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "ecynav.com",
@@ -2908,12 +3075,13 @@
    "mirrors": [
     "www.ecynav.com"
    ],
-   "status": "slow",
-   "latency": 4.16,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.92,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.cycani.org",
@@ -2925,12 +3093,13 @@
     "动漫"
    ],
    "mirrors": [],
-   "status": "up",
-   "latency": 2.62,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "blocked",
+   "latency": 0.67,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 403,
+   "fail_streak": 0
   },
   {
    "id": "www.yinhuadm.net",
@@ -2945,12 +3114,13 @@
    "mirrors": [
     "www.yinhuadm.cc"
    ],
-   "status": "slow",
-   "latency": 6.08,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.42,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.233dm.com",
@@ -2964,11 +3134,12 @@
    ],
    "mirrors": [],
    "status": "up",
-   "latency": 2.92,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.32,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "fantuantv.com",
@@ -2981,12 +3152,13 @@
     "二次元"
    ],
    "mirrors": [],
-   "status": "slow",
-   "latency": 3.67,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.42,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "aeete.com",
@@ -3004,11 +3176,12 @@
     "www.aeete.com"
    ],
    "status": "up",
-   "latency": 2.96,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.35,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "kz87.com",
@@ -3023,12 +3196,13 @@
    "mirrors": [
     "www.kz87.com"
    ],
-   "status": "slow",
-   "latency": 3.12,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.78,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "dimtown.com",
@@ -3041,12 +3215,13 @@
     "二次元"
    ],
    "mirrors": [],
-   "status": "slow",
-   "latency": 3.24,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 1.62,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "dmmiku.com",
@@ -3062,11 +3237,12 @@
     "www.dmmiku.com"
    ],
    "status": "up",
-   "latency": 2.22,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.21,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "bgm.wiki",
@@ -3079,11 +3255,12 @@
    ],
    "mirrors": [],
    "status": "up",
-   "latency": 2.57,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.1,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.netflixgc.com",
@@ -3099,11 +3276,12 @@
    ],
    "mirrors": [],
    "status": "up",
-   "latency": 2.21,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.15,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": true,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "dmwo.one",
@@ -3119,12 +3297,13 @@
    "mirrors": [
     "www.dmwo.one"
    ],
-   "status": "slow",
-   "latency": 3.4,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "blocked",
+   "latency": 0.06,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 403,
+   "fail_streak": 0
   },
   {
    "id": "www.hdmoli.com",
@@ -3134,12 +3313,13 @@
    "desc": "高清电影、剧集与动画资源下载",
    "tags": [],
    "mirrors": [],
-   "status": "slow",
-   "latency": 3.58,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 1.18,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.ssrfun.com",
@@ -3154,11 +3334,12 @@
    ],
    "mirrors": [],
    "status": "up",
-   "latency": 2.54,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.1,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.cycity.pro",
@@ -3169,11 +3350,12 @@
    "tags": [],
    "mirrors": [],
    "status": "up",
-   "latency": 2.73,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.74,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.mandao.me",
@@ -3187,11 +3369,12 @@
    ],
    "mirrors": [],
    "status": "up",
-   "latency": 2.88,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.53,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.drys.top",
@@ -3206,11 +3389,12 @@
    ],
    "mirrors": [],
    "status": "up",
-   "latency": 2.44,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.2,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "zzmplus.com",
@@ -3225,11 +3409,12 @@
    ],
    "mirrors": [],
    "status": "up",
-   "latency": 2.52,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.77,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "ymvid.com",
@@ -3245,11 +3430,12 @@
     "www.ymvid.com"
    ],
    "status": "blocked",
-   "latency": 2.7,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.2,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 403
+   "http_code": 403,
+   "fail_streak": 0
   },
   {
    "id": "www.huazidm.com",
@@ -3263,11 +3449,12 @@
    ],
    "mirrors": [],
    "status": "up",
-   "latency": 2.85,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.5,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.tsdm39.com",
@@ -3282,11 +3469,12 @@
    ],
    "mirrors": [],
    "status": "down",
-   "latency": null,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.26,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 0
+   "http_code": 500,
+   "fail_streak": 1
   },
   {
    "id": "www.ciyuangou.net",
@@ -3299,12 +3487,13 @@
     "二次元"
    ],
    "mirrors": [],
-   "status": "slow",
-   "latency": 3.75,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 1.17,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.kanmovie.com",
@@ -3318,12 +3507,13 @@
     "二次元"
    ],
    "mirrors": [],
-   "status": "slow",
-   "latency": 3.3,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.21,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.omofuns.com",
@@ -3338,11 +3528,12 @@
    ],
    "mirrors": [],
    "status": "up",
-   "latency": 2.56,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.29,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.omofuna.com",
@@ -3359,11 +3550,12 @@
     "cn.211dm.com"
    ],
    "status": "up",
-   "latency": 2.93,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.25,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.skr1.cc",
@@ -3378,12 +3570,13 @@
    "mirrors": [
     "www.skr2.cc"
    ],
-   "status": "slow",
-   "latency": 4.59,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 1.26,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.agekk.com",
@@ -3398,11 +3591,12 @@
    ],
    "mirrors": [],
    "status": "up",
-   "latency": 2.87,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.18,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.juchangtv.cc",
@@ -3416,12 +3610,13 @@
     "二次元"
    ],
    "mirrors": [],
-   "status": "slow",
-   "latency": 3.58,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 1.84,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.yimoe.cc",
@@ -3436,10 +3631,12 @@
    "mirrors": [],
    "status": "slow",
    "latency": 3.29,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 0,
+   "fail_streak": 1,
+   "flaky": true
   },
   {
    "id": "cn.agekkkk.com",
@@ -3454,11 +3651,12 @@
    ],
    "mirrors": [],
    "status": "up",
-   "latency": 2.68,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.28,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.pinxinfan.com",
@@ -3473,11 +3671,12 @@
    ],
    "mirrors": [],
    "status": "up",
-   "latency": 2.81,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.17,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.fqdm.cc",
@@ -3491,11 +3690,12 @@
    ],
    "mirrors": [],
    "status": "up",
-   "latency": 2.56,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 1.72,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.mxfuns.com",
@@ -3510,11 +3710,12 @@
    ],
    "mirrors": [],
    "status": "up",
-   "latency": 2.52,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.19,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "ai.animedb.cn",
@@ -3527,12 +3728,13 @@
     "二次元"
    ],
    "mirrors": [],
-   "status": "slow",
-   "latency": 4.46,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.76,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.77dpw.vip",
@@ -3547,11 +3749,12 @@
    ],
    "mirrors": [],
    "status": "slow",
-   "latency": 4.36,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 3.22,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.viz.com",
@@ -3562,11 +3765,12 @@
    "tags": [],
    "mirrors": [],
    "status": "up",
-   "latency": 2.53,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.25,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.akianime.cc",
@@ -3579,12 +3783,13 @@
     "二次元"
    ],
    "mirrors": [],
-   "status": "down",
-   "latency": null,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.61,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 0
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.zerochan.net",
@@ -3594,12 +3799,13 @@
    "desc": "oard",
    "tags": [],
    "mirrors": [],
-   "status": "slow",
-   "latency": 3.4,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.93,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.maghh.com",
@@ -3614,11 +3820,12 @@
    ],
    "mirrors": [],
    "status": "up",
-   "latency": 2.72,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.23,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.agedm.io",
@@ -3631,12 +3838,13 @@
     "二次元"
    ],
    "mirrors": [],
-   "status": "up",
-   "latency": 2.92,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "blocked",
+   "latency": 0.4,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 403,
+   "fail_streak": 0
   },
   {
    "id": "www.dora-video.cn",
@@ -3648,12 +3856,13 @@
     "动漫"
    ],
    "mirrors": [],
-   "status": "slow",
-   "latency": 6.9,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 1.36,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.dangniao.app",
@@ -3666,12 +3875,13 @@
     "二次元"
    ],
    "mirrors": [],
-   "status": "slow",
-   "latency": 3.4,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.68,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.anibk.com",
@@ -3686,10 +3896,12 @@
    "mirrors": [],
    "status": "slow",
    "latency": 3.58,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 0,
+   "fail_streak": 1,
+   "flaky": true
   },
   {
    "id": "bbs.h5dm.org",
@@ -3702,12 +3914,13 @@
     "二次元"
    ],
    "mirrors": [],
-   "status": "slow",
-   "latency": 3.21,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.38,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "cnc.dm5.com",
@@ -3721,11 +3934,12 @@
    ],
    "mirrors": [],
    "status": "up",
-   "latency": 0.48,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.51,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.moexun.net",
@@ -3738,12 +3952,13 @@
     "二次元"
    ],
    "mirrors": [],
-   "status": "slow",
-   "latency": 3.3,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.55,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "myanimelist.net",
@@ -3754,11 +3969,12 @@
    "tags": [],
    "mirrors": [],
    "status": "up",
-   "latency": 2.46,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.24,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "anifun.cn",
@@ -3772,11 +3988,12 @@
    ],
    "mirrors": [],
    "status": "up",
-   "latency": 2.25,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 1.38,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.kansou.me",
@@ -3788,12 +4005,13 @@
     "动漫"
    ],
    "mirrors": [],
-   "status": "slow",
-   "latency": 5.31,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 1.09,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "share.xfsub.org",
@@ -3807,12 +4025,13 @@
     "二次元"
    ],
    "mirrors": [],
-   "status": "slow",
-   "latency": 6.54,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 2.9,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.xydm.net",
@@ -3825,12 +4044,13 @@
     "二次元"
    ],
    "mirrors": [],
-   "status": "down",
-   "latency": null,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.85,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 0
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "safebooru.org",
@@ -3841,11 +4061,12 @@
    "tags": [],
    "mirrors": [],
    "status": "up",
-   "latency": 2.36,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.27,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "pro.emofans1.com",
@@ -3859,11 +4080,12 @@
    ],
    "mirrors": [],
    "status": "down",
-   "latency": 3.26,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.21,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 520
+   "http_code": 520,
+   "fail_streak": 1
   },
   {
    "id": "anime-skip.com",
@@ -3874,11 +4096,12 @@
    "tags": [],
    "mirrors": [],
    "status": "up",
-   "latency": 2.91,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.29,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "anime-data.com",
@@ -3888,12 +4111,13 @@
    "desc": "Anime Data",
    "tags": [],
    "mirrors": [],
-   "status": "slow",
-   "latency": 4.27,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.3,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "anime-pictures.net",
@@ -3904,11 +4128,12 @@
    "tags": [],
    "mirrors": [],
    "status": "up",
-   "latency": 2.77,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.37,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.anime-sharing.com",
@@ -3919,11 +4144,12 @@
    "tags": [],
    "mirrors": [],
    "status": "up",
-   "latency": 2.37,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.24,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "tvtfun.net",
@@ -3937,12 +4163,13 @@
    "mirrors": [
     "www.tvtfun.net"
    ],
-   "status": "slow",
-   "latency": 3.85,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 1.6,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "animoe.org",
@@ -3956,11 +4183,12 @@
    ],
    "mirrors": [],
    "status": "blocked",
-   "latency": 2.53,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.18,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 403
+   "http_code": 403,
+   "fail_streak": 0
   },
   {
    "id": "www.aimanzhan.com",
@@ -3974,11 +4202,12 @@
    ],
    "mirrors": [],
    "status": "up",
-   "latency": 1.04,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 2.1,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.2rk.cc",
@@ -3991,12 +4220,13 @@
     "二次元"
    ],
    "mirrors": [],
-   "status": "slow",
-   "latency": 3.85,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.52,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "anime1.cc",
@@ -4007,11 +4237,12 @@
    "tags": [],
    "mirrors": [],
    "status": "up",
-   "latency": 2.32,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.25,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "animegoclub.com",
@@ -4021,12 +4252,13 @@
    "desc": "eetが暮れる。東京が灯る。",
    "tags": [],
    "mirrors": [],
-   "status": "slow",
-   "latency": 3.22,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.29,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.mutedm.com",
@@ -4039,12 +4271,13 @@
     "二次元"
    ],
    "mirrors": [],
-   "status": "slow",
-   "latency": 3.14,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.96,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.animenewsnetwork.com",
@@ -4055,11 +4288,12 @@
    "tags": [],
    "mirrors": [],
    "status": "up",
-   "latency": 2.54,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.22,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.anime-planet.com",
@@ -4070,11 +4304,12 @@
    "tags": [],
    "mirrors": [],
    "status": "blocked",
-   "latency": 2.26,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.09,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 403
+   "http_code": 403,
+   "fail_streak": 0
   },
   {
    "id": "mini4k.io",
@@ -4087,11 +4322,12 @@
    ],
    "mirrors": [],
    "status": "up",
-   "latency": 2.47,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.1,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.esoua.com",
@@ -4103,12 +4339,13 @@
     "网盘"
    ],
    "mirrors": [],
-   "status": "up",
-   "latency": 0.48,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "slow",
+   "latency": 4.6,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "cilixiong.org",
@@ -4120,12 +4357,13 @@
     "磁力"
    ],
    "mirrors": [],
-   "status": "slow",
-   "latency": 3.61,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.37,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "lemonun.top",
@@ -4137,12 +4375,13 @@
     "磁力"
    ],
    "mirrors": [],
-   "status": "slow",
-   "latency": 3.15,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.48,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "gy4k.top",
@@ -4157,12 +4396,13 @@
     "免费"
    ],
    "mirrors": [],
-   "status": "slow",
-   "latency": 3.97,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.89,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "fantuansjz.com",
@@ -4174,12 +4414,13 @@
     "蓝光"
    ],
    "mirrors": [],
-   "status": "slow",
-   "latency": 4.47,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.15,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.btbtla.com",
@@ -4193,12 +4434,13 @@
     "磁力"
    ],
    "mirrors": [],
-   "status": "slow",
-   "latency": 3.98,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.53,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.dytt8899.com",
@@ -4208,12 +4450,13 @@
    "desc": "电影天堂",
    "tags": [],
    "mirrors": [],
-   "status": "slow",
-   "latency": 3.08,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 1.04,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.uump4.cc",
@@ -4223,12 +4466,13 @@
    "desc": "4K下载站点，打开即用",
    "tags": [],
    "mirrors": [],
-   "status": "slow",
-   "latency": 3.25,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.6,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.kkpans.com",
@@ -4242,12 +4486,13 @@
     "网盘"
    ],
    "mirrors": [],
-   "status": "slow",
-   "latency": 3.36,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.31,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.dyg22.com",
@@ -4260,12 +4505,13 @@
     "磁力"
    ],
    "mirrors": [],
-   "status": "slow",
-   "latency": 4.34,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 1.28,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "xn--tfr036ez7d.xyz",
@@ -4278,11 +4524,12 @@
    ],
    "mirrors": [],
    "status": "up",
-   "latency": 2.86,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.4,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "btxiazai.litxdh.com",
@@ -4294,12 +4541,13 @@
     "磁力"
    ],
    "mirrors": [],
-   "status": "slow",
-   "latency": 5.06,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.65,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "cilisousuodaohang.litxdh.com",
@@ -4311,12 +4559,13 @@
     "磁力"
    ],
    "mirrors": [],
-   "status": "slow",
-   "latency": 3.8,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.64,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "aipan.me",
@@ -4333,12 +4582,13 @@
    "mirrors": [
     "www.aipan.me"
    ],
-   "status": "slow",
-   "latency": 3.46,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.53,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.xl720.com",
@@ -4348,12 +4598,13 @@
    "desc": "搜索结果 – 最新720P、1080P高清迅雷电影下载网站",
    "tags": [],
    "mirrors": [],
-   "status": "slow",
-   "latency": 3.69,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 1.05,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.xb6v.com",
@@ -4365,12 +4616,13 @@
     "免费"
    ],
    "mirrors": [],
-   "status": "slow",
-   "latency": 5.04,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.74,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.btdx8.net",
@@ -4383,11 +4635,12 @@
    ],
    "mirrors": [],
    "status": "slow",
-   "latency": 7.5,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 3.35,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.dygangs.net",
@@ -4398,11 +4651,12 @@
    "tags": [],
    "mirrors": [],
    "status": "up",
-   "latency": 2.9,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.17,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.easyoo.cn",
@@ -4416,11 +4670,12 @@
    ],
    "mirrors": [],
    "status": "up",
-   "latency": 0.94,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 1.0,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.jianguoyun.com",
@@ -4433,11 +4688,12 @@
    ],
    "mirrors": [],
    "status": "up",
-   "latency": 0.83,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 1.0,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "projext.run",
@@ -4449,12 +4705,13 @@
     "无广告"
    ],
    "mirrors": [],
-   "status": "slow",
-   "latency": 3.77,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.94,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "jujuso.com",
@@ -4466,12 +4723,13 @@
     "网盘"
    ],
    "mirrors": [],
-   "status": "slow",
-   "latency": 3.84,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.68,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.ziyuanm.com",
@@ -4483,10 +4741,12 @@
    "mirrors": [],
    "status": "up",
    "latency": 1.41,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 0,
+   "fail_streak": 1,
+   "flaky": true
   },
   {
    "id": "so.migei.com",
@@ -4496,12 +4756,13 @@
    "desc": "网盘搜索站点，打开即用",
    "tags": [],
    "mirrors": [],
-   "status": "slow",
-   "latency": 3.34,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.62,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "wanwangso.com",
@@ -4513,12 +4774,13 @@
    "mirrors": [
     "www.wanwangso.com"
    ],
-   "status": "slow",
-   "latency": 4.21,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.99,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "yiso.fun",
@@ -4530,12 +4792,13 @@
     "网盘"
    ],
    "mirrors": [],
-   "status": "slow",
-   "latency": 6.71,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 1.56,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "sotvla.cc",
@@ -4549,12 +4812,13 @@
    "mirrors": [
     "www.sotvla.cc"
    ],
-   "status": "slow",
-   "latency": 3.73,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.22,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "kkso.net",
@@ -4568,12 +4832,13 @@
     "免费"
    ],
    "mirrors": [],
-   "status": "slow",
-   "latency": 3.23,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.69,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "gugeso.com",
@@ -4587,12 +4852,13 @@
     "免费"
    ],
    "mirrors": [],
-   "status": "slow",
-   "latency": 3.08,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.71,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.yubaipan.com",
@@ -4604,12 +4870,13 @@
     "网盘"
    ],
    "mirrors": [],
-   "status": "slow",
-   "latency": 3.69,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 1.04,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "zyxq.xyz",
@@ -4621,12 +4888,13 @@
     "网盘"
    ],
    "mirrors": [],
-   "status": "slow",
-   "latency": 4.33,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 1.18,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "xusou.cn",
@@ -4640,12 +4908,13 @@
    "mirrors": [
     "www.xusou.cn"
    ],
-   "status": "slow",
-   "latency": 3.11,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.77,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.hjdang.com",
@@ -4657,12 +4926,13 @@
     "网盘"
    ],
    "mirrors": [],
-   "status": "up",
-   "latency": 0.93,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "slow",
+   "latency": 4.8,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "aliso.cc",
@@ -4672,12 +4942,13 @@
    "desc": "阿里搜",
    "tags": [],
    "mirrors": [],
-   "status": "slow",
-   "latency": 4.77,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 1.6,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.qileso.com",
@@ -4690,12 +4961,13 @@
     "免费"
    ],
    "mirrors": [],
-   "status": "slow",
-   "latency": 3.06,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.72,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "33.agilestudio.cn",
@@ -4706,11 +4978,12 @@
    "tags": [],
    "mirrors": [],
    "status": "up",
-   "latency": 2.02,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.9,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "dapanso.com",
@@ -4722,12 +4995,13 @@
     "网盘"
    ],
    "mirrors": [],
-   "status": "slow",
-   "latency": 7.65,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.31,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.nmme.xyz",
@@ -4737,12 +5011,13 @@
    "desc": "网盘搜索站点，打开即用",
    "tags": [],
    "mirrors": [],
-   "status": "slow",
-   "latency": 3.28,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.32,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "pansoso.com",
@@ -4755,11 +5030,12 @@
    ],
    "mirrors": [],
    "status": "up",
-   "latency": 0.94,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.81,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "pan.qianfan.app",
@@ -4771,12 +5047,13 @@
     "网盘"
    ],
    "mirrors": [],
-   "status": "down",
-   "latency": null,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.74,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 0
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "miaosou.fun",
@@ -4788,12 +5065,13 @@
     "网盘"
    ],
    "mirrors": [],
-   "status": "slow",
-   "latency": 6.27,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 1.7,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.jiumodiary.com",
@@ -4803,12 +5081,13 @@
    "desc": "文档搜索引擎",
    "tags": [],
    "mirrors": [],
-   "status": "slow",
-   "latency": 3.39,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.22,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.codelicence.cn",
@@ -4822,11 +5101,12 @@
    ],
    "mirrors": [],
    "status": "up",
-   "latency": 0.98,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 1.12,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "bbs.dyyjpro.com",
@@ -4838,12 +5118,13 @@
     "网盘"
    ],
    "mirrors": [],
-   "status": "slow",
-   "latency": 4.72,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.54,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.feijipan.com",
@@ -4856,11 +5137,12 @@
    ],
    "mirrors": [],
    "status": "up",
-   "latency": 1.2,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.91,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.soman.com",
@@ -4873,11 +5155,12 @@
     "www.hisoman.com"
    ],
    "status": "up",
-   "latency": 2.97,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.17,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.xiaomapan.com",
@@ -4889,12 +5172,13 @@
     "网盘"
    ],
    "mirrors": [],
-   "status": "slow",
-   "latency": 4.2,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.92,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "miaokan.cc",
@@ -4906,12 +5190,13 @@
     "免费"
    ],
    "mirrors": [],
-   "status": "slow",
-   "latency": 3.78,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 1.12,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.ziyuanzu.com",
@@ -4921,12 +5206,13 @@
    "desc": "影视资源站大全 最新影视采集站m3u8接口/苹果CMS视频源测速网 - 资源组",
    "tags": [],
    "mirrors": [],
-   "status": "slow",
-   "latency": 3.22,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.28,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "jipinvip.com",
@@ -4938,12 +5224,13 @@
     "免费"
    ],
    "mirrors": [],
-   "status": "slow",
-   "latency": 3.74,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.49,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "nz99.xyz",
@@ -4955,12 +5242,13 @@
     "字幕"
    ],
    "mirrors": [],
-   "status": "slow",
-   "latency": 8.15,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 1.93,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.shenbibi.com",
@@ -4972,12 +5260,13 @@
     "字幕"
    ],
    "mirrors": [],
-   "status": "slow",
-   "latency": 4.7,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.28,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.zmsub.top",
@@ -4989,12 +5278,13 @@
     "字幕"
    ],
    "mirrors": [],
-   "status": "slow",
-   "latency": 3.08,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.47,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "zm.i8k.tv",
@@ -5007,12 +5297,13 @@
     "免费"
    ],
    "mirrors": [],
-   "status": "slow",
-   "latency": 4.3,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.71,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "tongchuan.iflyrec.com",
@@ -5025,11 +5316,12 @@
    ],
    "mirrors": [],
    "status": "up",
-   "latency": 1.26,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.91,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "yizhi.iflyrec.com",
@@ -5043,10 +5335,11 @@
    "mirrors": [],
    "status": "up",
    "latency": 1.37,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "subs.kamigami.org",
@@ -5058,12 +5351,13 @@
     "字幕"
    ],
    "mirrors": [],
-   "status": "slow",
-   "latency": 4.46,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.14,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "dongpian17.com",
@@ -5073,12 +5367,13 @@
    "desc": "AI 找片 + 片单 + 播放三合一",
    "tags": [],
    "mirrors": [],
-   "status": "up",
-   "latency": 1.44,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "blocked",
+   "latency": 0.35,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 403,
+   "fail_streak": 0
   },
   {
    "id": "baipiaozhe.ai",
@@ -5088,12 +5383,13 @@
    "desc": "souju.ai - AI影视搜索与内容发现",
    "tags": [],
    "mirrors": [],
-   "status": "slow",
-   "latency": 3.45,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "blocked",
+   "latency": 0.14,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 403,
+   "fail_streak": 0
   },
   {
    "id": "kanju.ai",
@@ -5103,12 +5399,13 @@
    "desc": "AI找片站点，打开即用",
    "tags": [],
    "mirrors": [],
-   "status": "slow",
-   "latency": 3.11,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "blocked",
+   "latency": 0.31,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 403,
+   "fail_streak": 0
   },
   {
    "id": "xiguadh.com",
@@ -5120,12 +5417,13 @@
    "mirrors": [
     "www.xiguadh.com"
    ],
-   "status": "slow",
-   "latency": 4.06,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.22,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "jsard.com",
@@ -5137,12 +5435,13 @@
    "mirrors": [
     "www.jsard.com"
    ],
-   "status": "slow",
-   "latency": 4.89,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.64,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.pianyes.com",
@@ -5154,12 +5453,13 @@
     "免费"
    ],
    "mirrors": [],
-   "status": "slow",
-   "latency": 5.19,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 1.08,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.kankanwu.com",
@@ -5171,12 +5471,13 @@
     "免费"
    ],
    "mirrors": [],
-   "status": "slow",
-   "latency": 4.61,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.85,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.6v123.com",
@@ -5186,12 +5487,13 @@
    "desc": "导航发布站点，打开即用",
    "tags": [],
    "mirrors": [],
-   "status": "slow",
-   "latency": 4.54,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.75,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "bizhi.2rdh.com",
@@ -5204,12 +5506,13 @@
     "免费"
    ],
    "mirrors": [],
-   "status": "slow",
-   "latency": 4.68,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.64,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.yydsok.com",
@@ -5219,12 +5522,13 @@
    "desc": "一个能当十个用，让追剧找电影最简单化",
    "tags": [],
    "mirrors": [],
-   "status": "slow",
-   "latency": 4.13,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.75,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.tomwan.com",
@@ -5234,12 +5538,13 @@
    "desc": "影视工具资源大全 - 高效网址导航平台",
    "tags": [],
    "mirrors": [],
-   "status": "slow",
-   "latency": 4.31,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.75,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "kan.kdp.cc",
@@ -5249,12 +5554,13 @@
    "desc": "电影网址大全，全新的网址收藏方式。",
    "tags": [],
    "mirrors": [],
-   "status": "slow",
-   "latency": 3.96,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.2,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.yysdy.com",
@@ -5265,11 +5571,12 @@
    "tags": [],
    "mirrors": [],
    "status": "up",
-   "latency": 0.82,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.6,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "4kvm.site",
@@ -5281,12 +5588,13 @@
     "4K"
    ],
    "mirrors": [],
-   "status": "slow",
-   "latency": 3.73,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.13,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "anee.cc",
@@ -5296,12 +5604,13 @@
    "desc": "有安逸相伴 追剧更安逸",
    "tags": [],
    "mirrors": [],
-   "status": "slow",
-   "latency": 5.89,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.58,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "zhuiju.me",
@@ -5311,12 +5620,13 @@
    "desc": "导航发布站点，打开即用",
    "tags": [],
    "mirrors": [],
-   "status": "slow",
-   "latency": 3.93,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 1.1,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.bmmyy.com",
@@ -5326,12 +5636,13 @@
    "desc": "导航发布站点，打开即用",
    "tags": [],
    "mirrors": [],
-   "status": "slow",
-   "latency": 3.65,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.16,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "16ys.top",
@@ -5341,12 +5652,13 @@
    "desc": "高清影视网站导航，尽在",
    "tags": [],
    "mirrors": [],
-   "status": "slow",
-   "latency": 3.33,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 1.05,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.3gbizhi.com",
@@ -5359,11 +5671,12 @@
    ],
    "mirrors": [],
    "status": "up",
-   "latency": 1.56,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 1.45,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "www.4adh.com",
@@ -5373,12 +5686,13 @@
    "desc": "不找了 - 这里更多优质资源！",
    "tags": [],
    "mirrors": [],
-   "status": "slow",
-   "latency": 4.88,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 1.66,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "app.liulian.ink",
@@ -5392,11 +5706,12 @@
    ],
    "mirrors": [],
    "status": "up",
-   "latency": 2.68,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.23,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": true,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "freefilms.app",
@@ -5411,11 +5726,12 @@
    ],
    "mirrors": [],
    "status": "up",
-   "latency": 2.17,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.11,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": true,
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "gh:youhunwl/tvapp",
@@ -6878,12 +7194,13 @@
    ],
    "mirrors": [],
    "status": "up",
-   "latency": 2.95,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.11,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
    "kind": "endpoint",
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/0827.json",
@@ -6897,12 +7214,13 @@
    ],
    "mirrors": [],
    "status": "up",
-   "latency": 2.44,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.11,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
    "kind": "endpoint",
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/list.m3u",
@@ -6915,13 +7233,14 @@
     "直链"
    ],
    "mirrors": [],
-   "status": "slow",
-   "latency": 3.04,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "status": "up",
+   "latency": 0.12,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
    "kind": "endpoint",
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "https://raw.githubusercontent.com/2hacc/TVBox/main/oktv.json",
@@ -6935,12 +7254,13 @@
    ],
    "mirrors": [],
    "status": "up",
-   "latency": 2.39,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.02,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
    "kind": "endpoint",
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "https://raw.githubusercontent.com/hafrey1/LunaTV-config/main/LunaTV-config.json",
@@ -6954,12 +7274,13 @@
    ],
    "mirrors": [],
    "status": "up",
-   "latency": 2.35,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.1,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
    "kind": "endpoint",
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "https://raw.githubusercontent.com/noimank/tvbox/main/tvboxmuti.json",
@@ -6973,12 +7294,13 @@
    ],
    "mirrors": [],
    "status": "up",
-   "latency": 2.54,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.11,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
    "kind": "endpoint",
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "https://raw.githubusercontent.com/cyao2q/files/master/ok.json",
@@ -6992,12 +7314,13 @@
    ],
    "mirrors": [],
    "status": "up",
-   "latency": 2.14,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.09,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
    "kind": "endpoint",
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "https://raw.githubusercontent.com/xianyuyimu/TVBOX-/main/TVBox/%E5%A4%9A%E4%BB%93.json",
@@ -7011,12 +7334,13 @@
    ],
    "mirrors": [],
    "status": "up",
-   "latency": 2.11,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.11,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
    "kind": "endpoint",
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "https://raw.githubusercontent.com/scovis/TVBox/main/R18.json",
@@ -7030,12 +7354,13 @@
    ],
    "mirrors": [],
    "status": "up",
-   "latency": 2.45,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.12,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
    "kind": "endpoint",
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "https://raw.githubusercontent.com/Dong-learn9/TVBox-zyjk/main/tvbox.json",
@@ -7049,12 +7374,13 @@
    ],
    "mirrors": [],
    "status": "up",
-   "latency": 2.13,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.11,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
    "kind": "endpoint",
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "https://raw.githubusercontent.com/jinenge/tvbox/main/tvbox.json",
@@ -7068,12 +7394,13 @@
    ],
    "mirrors": [],
    "status": "up",
-   "latency": 2.38,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.13,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
    "kind": "endpoint",
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "https://raw.githubusercontent.com/Supprise0901/TVBox_live/main/warehouse.txt",
@@ -7087,12 +7414,13 @@
    ],
    "mirrors": [],
    "status": "up",
-   "latency": 1.96,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.11,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
    "kind": "endpoint",
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "https://raw.githubusercontent.com/Supprise0901/TVBox_live/main/live.txt",
@@ -7106,12 +7434,13 @@
    ],
    "mirrors": [],
    "status": "up",
-   "latency": 1.9,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.07,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
    "kind": "endpoint",
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "https://raw.githubusercontent.com/tushen6/Tomorrow/master/tvbox.json",
@@ -7125,12 +7454,13 @@
    ],
    "mirrors": [],
    "status": "up",
-   "latency": 2.6,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.13,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
    "kind": "endpoint",
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "https://iptv-org.github.io/iptv/index.m3u",
@@ -7144,12 +7474,13 @@
    ],
    "mirrors": [],
    "status": "up",
-   "latency": 2.09,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.07,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
    "kind": "endpoint",
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u",
@@ -7163,12 +7494,13 @@
    ],
    "mirrors": [],
    "status": "up",
-   "latency": 2.05,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.07,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
    "kind": "endpoint",
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.txt",
@@ -7182,12 +7514,13 @@
    ],
    "mirrors": [],
    "status": "up",
-   "latency": 2.35,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.12,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
    "kind": "endpoint",
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "https://live.fanmingming.com/tv/m3u/ipv6.m3u",
@@ -7201,12 +7534,13 @@
    ],
    "mirrors": [],
    "status": "up",
-   "latency": 2.17,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.09,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
    "kind": "endpoint",
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u",
@@ -7220,12 +7554,13 @@
    ],
    "mirrors": [],
    "status": "up",
-   "latency": 2.25,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.07,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
    "kind": "endpoint",
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8",
@@ -7239,12 +7574,13 @@
    ],
    "mirrors": [],
    "status": "up",
-   "latency": 2.77,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.03,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
    "kind": "endpoint",
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.m3u",
@@ -7258,12 +7594,13 @@
    ],
    "mirrors": [],
    "status": "up",
-   "latency": 2.87,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.07,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
    "kind": "endpoint",
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u",
@@ -7277,12 +7614,13 @@
    ],
    "mirrors": [],
    "status": "up",
-   "latency": 1.91,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.07,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
    "kind": "endpoint",
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   },
   {
    "id": "https://m3u.ibert.me/txt/fmml_ipv6.txt",
@@ -7296,12 +7634,22 @@
    ],
    "mirrors": [],
    "status": "up",
-   "latency": 2.02,
-   "checked_at": "2026-12-27T05:34:42Z",
+   "latency": 0.21,
+   "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
    "kind": "endpoint",
-   "http_code": 200
+   "http_code": 200,
+   "fail_streak": 0
   }
- ]
+ ],
+ "stats": {
+  "total": 403,
+  "up": 363,
+  "slow": 12,
+  "blocked": 25,
+  "down": 3,
+  "alive_rate": 99.3,
+  "median_latency": 0.52
+ }
 }
