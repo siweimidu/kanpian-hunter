@@ -12,7 +12,12 @@
 <meta property="og:description" content="免费无广告的追剧资源指南，每天自动检测有效性。">
 <meta name="theme-color" content="#faf9f5">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%23c96442'/%3E%3Cpath d='M13 10.5v11l8.5-5.5z' fill='%23fff'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="style.css?v=20261227b">
+<link rel="stylesheet" href="style.css?v=20261227d">
+<style id=icon-btn-fallback>
+  /* 兜底：外部 CSS 命中旧缓存时，也保证圆形图标按钮内容居中 */
+  .nav-links a.icon-btn { padding: 0 !important; display: grid !important; place-items: center !important; }
+  .nav-links a.icon-btn > svg { display: block; margin: auto; }
+</style>
 </head>
 <body>
 <div class="curtain" id="curtain"><span>Loading the archive</span></div>
@@ -200,6 +205,6 @@
   </div>
 </footer>
 
-<script src="app.js?v=20261227b"></script>
+<script src="app.js?v=20261227d"></script>
 </body>
 </html>

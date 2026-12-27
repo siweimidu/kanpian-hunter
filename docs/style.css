@@ -248,6 +248,9 @@ body.has-pointer .spotlight { opacity: 1; }
 }
 .nav-links a:hover { color: var(--foreground); background: var(--surface-2); }
 
+/* 圆图标按钮：必须压过 .nav-links a 的 padding，否则内容区被挤偏 */
+.nav-links a.icon-btn { padding: 0; }
+
 .icon-btn {
   width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center;
   border: 1px solid var(--border); color: var(--muted-fg);
