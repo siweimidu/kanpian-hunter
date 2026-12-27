@@ -19,7 +19,7 @@
 <a href="LICENSE"><img src="https://img.shields.io/badge/许可-MIT-6E6D68?style=flat-square" alt="许可" /></a>
 <img src="https://img.shields.io/badge/检测-每天一次-C96442?style=flat-square" alt="检测" />
 
-<sub>最近一次全网检测：<strong>2026-12-27 13:55</strong>（北京时间）· 共 400 条可用资源</sub>
+<sub>最近一次全网检测：<strong>2026-12-27 14:03</strong>（北京时间）· 共 400 条可用资源</sub>
 
 </div>
 
@@ -71,7 +71,7 @@
 | 3 | **麦田影院** | `mtyy1.com` | 好看的电影电视剧,海量高清影视免费在线观看 | 🟢 | 0.59s |
 | 4 | **努努影院** | `nnyy.la` | 免费在线影院，高清影视无广告观看 | 🟢 | 0.81s |
 | 5 | **HDmoli** | `hdmoli.me` | 高清电影天堂 | 🟢 | 0.85s |
-| 6 | **看片狂人** | `kpkuang.one` | 看片狂人 | 🟢 | 0.07s |
+| 6 | **看片狂人** | `kpkuang.one` | 在线观影站点，打开即用 | 🟢 | 0.07s |
 | 7 | **飞流视频** | `www.flixflop.com` | 海量、优质、高清视频免费在线观看 | 🟢 | 0.09s |
 | 8 | **茶杯虎** | `cuptgr.com` | 热门影视在线观看 | 🟢 | 1.03s |
 | 9 | **嘀嗒影视** | `didahd.xyz` | 追剧神器 | 🟢 | 0.12s |
@@ -94,7 +94,7 @@
 | 站点 | 链接 | 说明 | 状态 | 响应 |
 |---|---|---|---|---|
 | 洛雪TV · 影视推荐 | [tv.lxyy.club](https://tv.lxyy.club) | 在线观影站点，打开即用 | 🟢 | 0.05s |
-| 看片狂人 | [kpkuang.one](https://kpkuang.one) | 看片狂人 | 🟢 | 0.07s |
+| 看片狂人 | [kpkuang.one](https://kpkuang.one) | 在线观影站点，打开即用 | 🟢 | 0.07s |
 | Best free movie sites (2 | [bestfreemovies.org](https://bestfreemovies.org) | 026) Best Free Movies | 🟢 | 0.08s |
 | 飞流视频 | [www.flixflop.com](https://www.flixflop.com) | 海量、优质、高清视频免费在线观看 | 🟢 | 0.09s |
 | 选择类似电影和电视节目的最佳推荐服务 | [leisidianying.com](https://leisidianying.com) | 在线观影站点，打开即用 | 🟢 | 0.11s |

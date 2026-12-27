@@ -146,6 +146,8 @@ if os.path.exists(csv_path):
                 desc = desc.rstrip('，,、 ') + '…'
             if len(desc) < 2:
                 desc = f'{cat_name}站点，打开即用'
+            if name and (desc == name or (desc.startswith(name) and len(desc) <= len(name) + 3)):
+                desc = f'{cat_name}站点，打开即用'
             mirrors = [m for m in (r.get('mirrors') or '').split(',') if m]
             st = 'blocked' if r['code'] == '403' else 'up'
             item = {
@@ -332,6 +334,21 @@ data = {
     'categories': CATS,
     'items': items,
 }
+
+# 统计口径与 check.py 保持一致，避免重建后存活率回落到默认值
+def _stats(its):
+    total = len(its)
+    cnt = {k: sum(1 for i in its if i.get('status') == k) for k in ('up', 'slow', 'blocked', 'down')}
+    lats = [i['latency'] for i in its
+            if isinstance(i.get('latency'), (int, float)) and i['latency'] > 0]
+    return {
+        'total': total,
+        'up': cnt['up'], 'slow': cnt['slow'], 'blocked': cnt['blocked'], 'down': cnt['down'],
+        'alive_rate': round((cnt['up'] + cnt['slow'] + cnt['blocked']) / total * 100, 1) if total else 0,
+        'median_latency': round(sorted(lats)[len(lats) // 2], 2) if lats else None,
+    }
+
+data['stats'] = _stats(items)
 with open(OUT, 'w', encoding='utf-8') as f:
     json.dump(data, f, ensure_ascii=False, indent=1)
 

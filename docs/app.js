@@ -113,14 +113,16 @@
     const rank = String(i + 1).padStart(2, '0');
     return `
       <a class="feat reveal" href="${it.url}" target="_blank" rel="noopener noreferrer">
-        <div class="feat-rank"><span>${rank}</span><span style="opacity:.45">/ ${STATUS_LABEL[it.status] || ''}</span></div>
-        <h3>${escapeHTML(it.name)}</h3>
-        <p>${escapeHTML(it.desc || '')}</p>
-        <div class="feat-meta">
-          ${statusDot(it.status)}
-          <span>${escapeHTML(hostOf(it.url))}</span>
-          ${latencyHTML(it)}
-          <span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M7 17L17 7M9 7h8v8"/></svg></span>
+        <div class="feat-rank">${rank}<small>${STATUS_LABEL[it.status] || ''}</small></div>
+        <div class="feat-body">
+          <h3>${escapeHTML(it.name)}</h3>
+          <p>${escapeHTML(it.desc || '')}</p>
+          <div class="feat-meta">
+            ${statusDot(it.status)}
+            <span>${escapeHTML(hostOf(it.url))}</span>
+            ${latencyHTML(it)}
+            <span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M7 17L17 7M9 7h8v8"/></svg></span>
+          </div>
         </div>
       </a>`;
   }
@@ -177,6 +179,27 @@
     els.featuredGrid.innerHTML = state.featured.map(featHTML).join('');
     els.featCount.textContent = state.featured.length + ' 个';
     watchReveals(els.featuredGrid);
+  }
+
+  function renderLive() {
+    const list = $('#liveList');
+    if (!list) return;
+    const pool = state.items
+      .filter((i) => i.status === 'up'
+        && typeof i.latency === 'number' && i.latency > 0
+        && !['endpoint', 'tvbox', 'iptv'].includes(i.category))
+      .sort((a, b) => a.latency - b.latency)
+      .slice(0, 5);
+    list.innerHTML = pool.map((it) => `
+      <div class="live-row">
+        <i class="status-dot ${it.status}"></i>
+        <span class="host">${escapeHTML(hostOf(it.url))}</span>
+        <span class="ms${it.latency < 1 ? ' good' : ''}">${it.latency.toFixed(2)}s</span>
+      </div>`).join('');
+    const t = $('#liveTime');
+    if (t) t.textContent = humanTime(state.data.generated_at);
+    const tot = $('#liveTotal');
+    if (tot) tot.textContent = state.items.length + ' 条在册';
   }
 
   function renderGrid(reset = true) {
@@ -375,6 +398,7 @@
 
     renderChips();
     renderFeatured();
+    renderLive();
     renderGrid(true);
     watchReveals();
 

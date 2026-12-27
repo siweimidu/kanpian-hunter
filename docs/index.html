@@ -23,8 +23,24 @@
 
 <header class="nav" id="nav">
   <a class="brand" href="#top">
-    <span class="brand-mark">追</span>
-    <span>Zhuiju <em>Pro</em></span>
+    <span class="brand-mark" aria-hidden="true">
+      <svg viewBox="0 0 40 40" width="30" height="30">
+        <defs>
+          <linearGradient id="zgrad" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#e8926f"/>
+            <stop offset="55%" stop-color="#c96442"/>
+            <stop offset="100%" stop-color="#9d4522"/>
+          </linearGradient>
+        </defs>
+        <rect x="0.5" y="0.5" width="39" height="39" rx="11.5" fill="#211f1c"/>
+        <rect x="0.5" y="0.5" width="39" height="39" rx="11.5" fill="none" stroke="#ffffff" stroke-opacity=".07"/>
+        <path d="M13 13.2h14.2L13.4 26.6h13.8"
+              fill="none" stroke="url(#zgrad)" stroke-width="2.9"
+              stroke-linecap="square" stroke-linejoin="miter"/>
+        <circle cx="27.6" cy="12.2" r="2.1" fill="#e8926f"/>
+      </svg>
+    </span>
+    <span class="brand-name">Zhuiju<em>Pro</em></span>
   </a>
   <nav class="nav-links">
     <a href="#featured">精选</a>
@@ -43,6 +59,7 @@
 
 <main id="top">
   <section class="hero wrap" id="hero">
+   <div class="hero-main">
     <span class="eyebrow"><span class="dot"></span>每天自动检测 · <span id="lastCheck">刚刚</span></span>
     <h1>
       <span class="line"><span>追剧这件事，</span></span>
@@ -84,6 +101,20 @@
         看精选 20
       </a>
     </div>
+   </div>
+
+   <aside class="live-panel" id="livePanel" aria-label="最近检测">
+     <div class="live-head">
+       <span class="live-dot"></span>
+       <span>LIVE CHECK</span>
+       <span class="live-time" id="liveTime">—</span>
+     </div>
+     <div class="live-list" id="liveList"></div>
+     <div class="live-foot">
+       <span>每 24 小时全量巡检</span>
+       <span id="liveTotal">—</span>
+     </div>
+   </aside>
   </section>
 
   <section class="section wrap" id="featured">

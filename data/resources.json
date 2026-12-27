@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T05:55:26Z",
+ "generated_at": "2026-12-27T06:03:53Z",
  "total": 403,
  "categories": [
   {
@@ -113,8 +113,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": true,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "archive.org",
@@ -129,8 +128,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.ondemandchina.com",
@@ -145,8 +143,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "fawesome.tv",
@@ -161,8 +158,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.free-moviess.xyz",
@@ -177,8 +173,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "watch.shout-tv.com",
@@ -193,8 +188,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "vumeto.live",
@@ -209,8 +203,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "filmzie.com",
@@ -225,8 +218,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.tvchinese.net",
@@ -241,8 +233,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "watch.plex.tv",
@@ -257,8 +248,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "efilm.online",
@@ -273,8 +263,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.viki.com",
@@ -289,8 +278,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "reelix.ac",
@@ -309,8 +297,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": true,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "mtyy1.com",
@@ -333,8 +320,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": true,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "nnyy.la",
@@ -352,8 +338,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": true,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "tianshang.cc",
@@ -371,8 +356,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "weishitv.xyz",
@@ -387,8 +371,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "hdmoli.me",
@@ -405,8 +388,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": true,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "diekawang.com",
@@ -423,8 +405,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 403,
-   "fail_streak": 0
+   "http_code": 403
   },
   {
    "id": "4k01.pianku.online",
@@ -441,15 +422,14 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "kpkuang.one",
    "name": "看片狂人",
    "url": "https://kpkuang.one",
    "category": "online",
-   "desc": "看片狂人",
+   "desc": "在线观影站点，打开即用",
    "tags": [],
    "mirrors": [
     "kpkuang.fun",
@@ -461,8 +441,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": true,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "sysub.com",
@@ -477,8 +456,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.flixflop.com",
@@ -495,8 +473,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": true,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.yingshiso.top",
@@ -511,8 +488,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "cuptgr.com",
@@ -527,8 +503,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": true,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.hkmovie.cn",
@@ -543,8 +518,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.ncat21.com",
@@ -568,8 +542,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "haopianwang.com",
@@ -586,8 +559,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "tv.lxyy.club",
@@ -602,8 +574,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "didahd.xyz",
@@ -620,8 +591,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": true,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.wmlia.com",
@@ -639,8 +609,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "dramasq.cc",
@@ -655,9 +624,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 0,
-   "fail_streak": 1,
-   "flaky": true
+   "http_code": 0
   },
   {
    "id": "ddys.app",
@@ -672,8 +639,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": true,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "cctv.bi8bo.cyou",
@@ -690,8 +656,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "zip0.com",
@@ -706,8 +671,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "kankanya.pro",
@@ -722,8 +686,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": true,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.keke1.app",
@@ -745,8 +708,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "1234yy.cc",
@@ -761,8 +723,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.kxyes.com",
@@ -781,8 +742,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "zbk123.com",
@@ -803,8 +763,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "ppxzy.top",
@@ -819,8 +778,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "best.i8k.tv",
@@ -835,8 +793,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "bestfreemovies.org",
@@ -851,8 +808,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "faxiantv.cc",
@@ -869,8 +825,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "video.ainunu.com",
@@ -885,8 +840,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "jiandantv.cc",
@@ -901,8 +855,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": true,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.6v520.com",
@@ -919,8 +872,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.uvod.tv",
@@ -935,8 +887,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.ikanju.cc",
@@ -951,8 +902,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "adys.me",
@@ -967,8 +917,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "adys.pro",
@@ -983,8 +932,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "gazes.store",
@@ -1001,8 +949,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.renren.pro",
@@ -1017,8 +964,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 0,
-   "fail_streak": 1
+   "http_code": 0
   },
   {
    "id": "www.laisd.com",
@@ -1035,8 +981,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "hellociqryx6e.com",
@@ -1053,8 +998,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "kuhh4jo.com",
@@ -1071,8 +1015,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.olevod.com",
@@ -1087,8 +1030,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.shortoftheweek.com",
@@ -1103,8 +1045,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.vcinema.cn",
@@ -1119,8 +1060,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.ece8.com",
@@ -1138,8 +1078,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "filmrise.com",
@@ -1154,8 +1093,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "fktv.me",
@@ -1172,8 +1110,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "tv6.cc",
@@ -1190,8 +1127,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "bbibi.cc",
@@ -1208,8 +1144,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "dahuangya.cc",
@@ -1226,8 +1161,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "documentaryheaven.com",
@@ -1242,8 +1176,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.ppnix.com",
@@ -1258,8 +1191,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": true,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.mddcloud.com.cn",
@@ -1276,8 +1208,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 403,
-   "fail_streak": 0
+   "http_code": 403
   },
   {
    "id": "freemoviescinema.com",
@@ -1292,8 +1223,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.9tvs.com",
@@ -1308,8 +1238,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "dhvideo.cc",
@@ -1326,8 +1255,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "treehousesub.com",
@@ -1342,9 +1270,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 0,
-   "fail_streak": 1,
-   "flaky": true
+   "http_code": 0
   },
   {
    "id": "www.wukongshipin.com",
@@ -1361,8 +1287,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "aikdy.com",
@@ -1379,8 +1304,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.bbibb.top",
@@ -1397,8 +1321,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.bbibi.cc",
@@ -1415,8 +1338,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "vv3nwjk.com",
@@ -1433,8 +1355,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "topdocumentaryfilms.com",
@@ -1449,8 +1370,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "ys.zrfme.com",
@@ -1465,8 +1385,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.libvio.cam",
@@ -1484,8 +1403,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": true,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.hhkan2.com",
@@ -1504,8 +1422,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.hhkan0.com",
@@ -1523,8 +1440,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": true,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "bestmovies.fun",
@@ -1539,8 +1455,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "zndy.top",
@@ -1555,8 +1470,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "dsxys.com",
@@ -1573,8 +1487,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "moovie.c2v2.com",
@@ -1589,8 +1502,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "xiaobaozhuiju.com",
@@ -1605,8 +1517,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.hkybqufgh.com",
@@ -1623,8 +1534,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "dianying.fm",
@@ -1639,8 +1549,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "tv.xn--yhqu5zs87a.top",
@@ -1655,8 +1564,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.duse0.com",
@@ -1675,8 +1583,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "aidi.pro",
@@ -1691,8 +1598,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "dduotv01.top",
@@ -1707,8 +1613,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "t-rex.tzfile.com",
@@ -1723,8 +1628,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.moviesubtitles.org",
@@ -1741,8 +1645,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.mvffm.net",
@@ -1757,8 +1660,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 403,
-   "fail_streak": 0
+   "http_code": 403
   },
   {
    "id": "leisidianying.com",
@@ -1773,8 +1675,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.holesfly.xyz",
@@ -1789,8 +1690,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.dushe9.app",
@@ -1809,8 +1709,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "ddys.io",
@@ -1827,8 +1726,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "4kzn.com",
@@ -1845,8 +1743,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.4kvm.com",
@@ -1863,9 +1760,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 0,
-   "fail_streak": 1,
-   "flaky": true
+   "http_code": 0
   },
   {
    "id": "4kfabuye.top",
@@ -1882,8 +1777,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 403,
-   "fail_streak": 0
+   "http_code": 403
   },
   {
    "id": "ucvod.com",
@@ -1898,8 +1792,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "tmvod.com",
@@ -1914,8 +1807,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 403,
-   "fail_streak": 0
+   "http_code": 403
   },
   {
    "id": "vidhub3.top",
@@ -1930,8 +1822,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 403,
-   "fail_streak": 0
+   "http_code": 403
   },
   {
    "id": "4kcz.com",
@@ -1948,8 +1839,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 403,
-   "fail_streak": 0
+   "http_code": 403
   },
   {
    "id": "www.wo4k.com",
@@ -1966,8 +1856,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 403,
-   "fail_streak": 0
+   "http_code": 403
   },
   {
    "id": "folkstreams.net",
@@ -1982,8 +1871,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.cz4k.com",
@@ -2000,8 +1888,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 403,
-   "fail_streak": 0
+   "http_code": 403
   },
   {
    "id": "www.novipnoad.ca",
@@ -2018,8 +1905,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 403,
-   "fail_streak": 0
+   "http_code": 403
   },
   {
    "id": "momovod.app",
@@ -2034,8 +1920,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 403,
-   "fail_streak": 0
+   "http_code": 403
   },
   {
    "id": "www.aniwatch.top",
@@ -2050,8 +1935,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "7movies.la",
@@ -2066,8 +1950,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 403,
-   "fail_streak": 0
+   "http_code": 403
   },
   {
    "id": "www.czzymovie.com",
@@ -2082,8 +1965,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 403,
-   "fail_streak": 0
+   "http_code": 403
   },
   {
    "id": "www.appmovie.art",
@@ -2098,8 +1980,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.4kcz.com",
@@ -2116,8 +1997,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 403,
-   "fail_streak": 0
+   "http_code": 403
   },
   {
    "id": "xifanys.com",
@@ -2139,8 +2019,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "darkvod.com",
@@ -2157,8 +2036,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "pandflix.com",
@@ -2179,8 +2057,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "imtlink.com",
@@ -2199,8 +2076,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.ysxq.cc",
@@ -2217,8 +2093,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": true,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.sypfjy.com",
@@ -2235,8 +2110,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.oleov.com",
@@ -2257,8 +2131,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.languangdy.com",
@@ -2278,8 +2151,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "uulook.top",
@@ -2297,8 +2169,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "yingxivod.com",
@@ -2319,8 +2190,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "kdrama-vault.surge.sh",
@@ -2335,8 +2205,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "yingshi.hezidh.com",
@@ -2353,8 +2222,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "ddmf.net",
@@ -2371,8 +2239,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "nbyy.tv",
@@ -2389,8 +2256,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "mj2046.com",
@@ -2407,8 +2273,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.fanxinzhui.com",
@@ -2426,8 +2291,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.nbyy.cc",
@@ -2442,8 +2306,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": true,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "waijumi.xyz",
@@ -2462,8 +2325,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": true,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.chaospace.xyz",
@@ -2482,8 +2344,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.bttwoo.com",
@@ -2504,8 +2365,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.btsj6.com",
@@ -2523,8 +2383,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.waha.cc",
@@ -2542,8 +2401,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "4kvm.tv",
@@ -2567,8 +2425,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "youzisp.tv",
@@ -2585,8 +2442,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.oleol.com",
@@ -2605,8 +2461,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "hanjudada.com",
@@ -2623,8 +2478,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.mjf2020.com",
@@ -2643,8 +2497,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "meijuwo.cc",
@@ -2662,8 +2515,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 403,
-   "fail_streak": 0
+   "http_code": 403
   },
   {
    "id": "kumi.cn",
@@ -2680,8 +2532,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "ebb.io",
@@ -2698,8 +2549,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": true,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "kazumi.app",
@@ -2716,8 +2566,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "anibt.net",
@@ -2736,8 +2585,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "animeko.org",
@@ -2754,8 +2602,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "sakuras.me",
@@ -2774,8 +2621,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": true,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.2cycd.com",
@@ -2795,8 +2641,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.iq.com",
@@ -2813,8 +2658,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "uzan.tv",
@@ -2833,8 +2677,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "hmgdm.com",
@@ -2852,8 +2695,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "antoc.cn",
@@ -2873,8 +2715,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "7sefun.top",
@@ -2894,8 +2735,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "qkan8.com",
@@ -2917,8 +2757,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 403,
-   "fail_streak": 0
+   "http_code": 403
   },
   {
    "id": "dongmandaohang.sodanav.com",
@@ -2937,8 +2776,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "dongmanhi.com",
@@ -2958,8 +2796,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.36dm.org",
@@ -2977,8 +2814,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "dm84.tv",
@@ -2999,8 +2835,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "yhdmoe.com",
@@ -3018,8 +2853,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "dongmanhuayuan.com",
@@ -3040,8 +2874,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "tsdm.cc",
@@ -3059,8 +2892,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "ecynav.com",
@@ -3080,8 +2912,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.cycani.org",
@@ -3098,8 +2929,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 403,
-   "fail_streak": 0
+   "http_code": 403
   },
   {
    "id": "www.yinhuadm.net",
@@ -3119,8 +2949,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.233dm.com",
@@ -3138,8 +2967,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "fantuantv.com",
@@ -3157,8 +2985,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "aeete.com",
@@ -3180,8 +3007,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "kz87.com",
@@ -3201,8 +3027,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "dimtown.com",
@@ -3220,8 +3045,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "dmmiku.com",
@@ -3241,8 +3065,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "bgm.wiki",
@@ -3259,8 +3082,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.netflixgc.com",
@@ -3280,8 +3102,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": true,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "dmwo.one",
@@ -3302,8 +3123,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 403,
-   "fail_streak": 0
+   "http_code": 403
   },
   {
    "id": "www.hdmoli.com",
@@ -3318,8 +3138,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.ssrfun.com",
@@ -3338,8 +3157,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.cycity.pro",
@@ -3354,8 +3172,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.mandao.me",
@@ -3373,8 +3190,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.drys.top",
@@ -3393,8 +3209,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "zzmplus.com",
@@ -3413,8 +3228,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "ymvid.com",
@@ -3434,8 +3248,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 403,
-   "fail_streak": 0
+   "http_code": 403
   },
   {
    "id": "www.huazidm.com",
@@ -3453,8 +3266,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.tsdm39.com",
@@ -3473,8 +3285,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 500,
-   "fail_streak": 1
+   "http_code": 500
   },
   {
    "id": "www.ciyuangou.net",
@@ -3492,8 +3303,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.kanmovie.com",
@@ -3512,8 +3322,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.omofuns.com",
@@ -3532,8 +3341,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.omofuna.com",
@@ -3554,8 +3362,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.skr1.cc",
@@ -3575,8 +3382,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.agekk.com",
@@ -3595,8 +3401,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.juchangtv.cc",
@@ -3615,8 +3420,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.yimoe.cc",
@@ -3634,9 +3438,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 0,
-   "fail_streak": 1,
-   "flaky": true
+   "http_code": 0
   },
   {
    "id": "cn.agekkkk.com",
@@ -3655,8 +3457,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.pinxinfan.com",
@@ -3675,8 +3476,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.fqdm.cc",
@@ -3694,8 +3494,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.mxfuns.com",
@@ -3714,8 +3513,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "ai.animedb.cn",
@@ -3733,8 +3531,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.77dpw.vip",
@@ -3753,8 +3550,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.viz.com",
@@ -3769,8 +3565,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.akianime.cc",
@@ -3788,8 +3583,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.zerochan.net",
@@ -3804,8 +3598,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.maghh.com",
@@ -3824,8 +3617,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.agedm.io",
@@ -3843,8 +3635,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 403,
-   "fail_streak": 0
+   "http_code": 403
   },
   {
    "id": "www.dora-video.cn",
@@ -3861,8 +3652,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.dangniao.app",
@@ -3880,8 +3670,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.anibk.com",
@@ -3899,9 +3688,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 0,
-   "fail_streak": 1,
-   "flaky": true
+   "http_code": 0
   },
   {
    "id": "bbs.h5dm.org",
@@ -3919,8 +3706,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "cnc.dm5.com",
@@ -3938,8 +3724,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.moexun.net",
@@ -3957,8 +3742,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "myanimelist.net",
@@ -3973,8 +3757,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "anifun.cn",
@@ -3992,8 +3775,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.kansou.me",
@@ -4010,8 +3792,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "share.xfsub.org",
@@ -4030,8 +3811,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.xydm.net",
@@ -4049,8 +3829,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "safebooru.org",
@@ -4065,8 +3844,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "pro.emofans1.com",
@@ -4084,8 +3862,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 520,
-   "fail_streak": 1
+   "http_code": 520
   },
   {
    "id": "anime-skip.com",
@@ -4100,8 +3877,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "anime-data.com",
@@ -4116,8 +3892,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "anime-pictures.net",
@@ -4132,8 +3907,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.anime-sharing.com",
@@ -4148,8 +3922,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "tvtfun.net",
@@ -4168,8 +3941,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "animoe.org",
@@ -4187,8 +3959,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 403,
-   "fail_streak": 0
+   "http_code": 403
   },
   {
    "id": "www.aimanzhan.com",
@@ -4206,8 +3977,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.2rk.cc",
@@ -4225,8 +3995,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "anime1.cc",
@@ -4241,8 +4010,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "animegoclub.com",
@@ -4257,8 +4025,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.mutedm.com",
@@ -4276,8 +4043,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.animenewsnetwork.com",
@@ -4292,8 +4058,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.anime-planet.com",
@@ -4308,8 +4073,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 403,
-   "fail_streak": 0
+   "http_code": 403
   },
   {
    "id": "mini4k.io",
@@ -4326,8 +4090,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.esoua.com",
@@ -4344,8 +4107,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "cilixiong.org",
@@ -4362,8 +4124,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "lemonun.top",
@@ -4380,8 +4141,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "gy4k.top",
@@ -4401,8 +4161,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "fantuansjz.com",
@@ -4419,8 +4178,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.btbtla.com",
@@ -4439,8 +4197,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.dytt8899.com",
@@ -4455,8 +4212,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.uump4.cc",
@@ -4471,8 +4227,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.kkpans.com",
@@ -4491,8 +4246,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.dyg22.com",
@@ -4510,8 +4264,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "xn--tfr036ez7d.xyz",
@@ -4528,8 +4281,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "btxiazai.litxdh.com",
@@ -4546,8 +4298,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "cilisousuodaohang.litxdh.com",
@@ -4564,8 +4315,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "aipan.me",
@@ -4587,8 +4337,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.xl720.com",
@@ -4603,8 +4352,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.xb6v.com",
@@ -4621,8 +4369,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.btdx8.net",
@@ -4639,8 +4386,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.dygangs.net",
@@ -4655,8 +4401,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.easyoo.cn",
@@ -4674,8 +4419,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.jianguoyun.com",
@@ -4692,8 +4436,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "projext.run",
@@ -4710,8 +4453,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "jujuso.com",
@@ -4728,8 +4470,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.ziyuanm.com",
@@ -4744,9 +4485,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 0,
-   "fail_streak": 1,
-   "flaky": true
+   "http_code": 0
   },
   {
    "id": "so.migei.com",
@@ -4761,8 +4500,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "wanwangso.com",
@@ -4779,8 +4517,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "yiso.fun",
@@ -4797,8 +4534,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "sotvla.cc",
@@ -4817,8 +4553,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "kkso.net",
@@ -4837,8 +4572,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "gugeso.com",
@@ -4857,8 +4591,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.yubaipan.com",
@@ -4875,8 +4608,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "zyxq.xyz",
@@ -4893,8 +4625,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "xusou.cn",
@@ -4913,8 +4644,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.hjdang.com",
@@ -4931,8 +4661,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "aliso.cc",
@@ -4947,8 +4676,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.qileso.com",
@@ -4966,8 +4694,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "33.agilestudio.cn",
@@ -4982,8 +4709,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "dapanso.com",
@@ -5000,8 +4726,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.nmme.xyz",
@@ -5016,8 +4741,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "pansoso.com",
@@ -5034,8 +4758,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "pan.qianfan.app",
@@ -5052,8 +4775,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "miaosou.fun",
@@ -5070,8 +4792,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.jiumodiary.com",
@@ -5086,8 +4807,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.codelicence.cn",
@@ -5105,8 +4825,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "bbs.dyyjpro.com",
@@ -5123,8 +4842,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.feijipan.com",
@@ -5141,8 +4859,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.soman.com",
@@ -5159,8 +4876,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.xiaomapan.com",
@@ -5177,8 +4893,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "miaokan.cc",
@@ -5195,8 +4910,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.ziyuanzu.com",
@@ -5211,8 +4925,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "jipinvip.com",
@@ -5229,8 +4942,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "nz99.xyz",
@@ -5247,8 +4959,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.shenbibi.com",
@@ -5265,8 +4976,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.zmsub.top",
@@ -5283,8 +4993,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "zm.i8k.tv",
@@ -5302,8 +5011,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "tongchuan.iflyrec.com",
@@ -5320,8 +5028,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "yizhi.iflyrec.com",
@@ -5338,8 +5045,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "subs.kamigami.org",
@@ -5356,8 +5062,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "dongpian17.com",
@@ -5372,8 +5077,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 403,
-   "fail_streak": 0
+   "http_code": 403
   },
   {
    "id": "baipiaozhe.ai",
@@ -5388,8 +5092,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 403,
-   "fail_streak": 0
+   "http_code": 403
   },
   {
    "id": "kanju.ai",
@@ -5404,8 +5107,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 403,
-   "fail_streak": 0
+   "http_code": 403
   },
   {
    "id": "xiguadh.com",
@@ -5422,8 +5124,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "jsard.com",
@@ -5440,8 +5141,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.pianyes.com",
@@ -5458,8 +5158,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.kankanwu.com",
@@ -5476,8 +5175,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.6v123.com",
@@ -5492,8 +5190,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "bizhi.2rdh.com",
@@ -5511,8 +5208,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.yydsok.com",
@@ -5527,8 +5223,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.tomwan.com",
@@ -5543,8 +5238,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "kan.kdp.cc",
@@ -5559,8 +5253,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.yysdy.com",
@@ -5575,8 +5268,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "4kvm.site",
@@ -5593,8 +5285,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "anee.cc",
@@ -5609,8 +5300,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "zhuiju.me",
@@ -5625,8 +5315,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.bmmyy.com",
@@ -5641,8 +5330,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "16ys.top",
@@ -5657,8 +5345,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.3gbizhi.com",
@@ -5675,8 +5362,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "www.4adh.com",
@@ -5691,8 +5377,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": false,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "app.liulian.ink",
@@ -5710,8 +5395,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": true,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "freefilms.app",
@@ -5730,8 +5414,7 @@
    "checked_at": "2026-12-27T05:55:26Z",
    "free": true,
    "featured": true,
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "gh:youhunwl/tvapp",
@@ -7199,8 +6882,7 @@
    "free": true,
    "featured": false,
    "kind": "endpoint",
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/0827.json",
@@ -7219,8 +6901,7 @@
    "free": true,
    "featured": false,
    "kind": "endpoint",
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/list.m3u",
@@ -7239,8 +6920,7 @@
    "free": true,
    "featured": false,
    "kind": "endpoint",
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "https://raw.githubusercontent.com/2hacc/TVBox/main/oktv.json",
@@ -7259,8 +6939,7 @@
    "free": true,
    "featured": false,
    "kind": "endpoint",
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "https://raw.githubusercontent.com/hafrey1/LunaTV-config/main/LunaTV-config.json",
@@ -7279,8 +6958,7 @@
    "free": true,
    "featured": false,
    "kind": "endpoint",
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "https://raw.githubusercontent.com/noimank/tvbox/main/tvboxmuti.json",
@@ -7299,8 +6977,7 @@
    "free": true,
    "featured": false,
    "kind": "endpoint",
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "https://raw.githubusercontent.com/cyao2q/files/master/ok.json",
@@ -7319,8 +6996,7 @@
    "free": true,
    "featured": false,
    "kind": "endpoint",
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "https://raw.githubusercontent.com/xianyuyimu/TVBOX-/main/TVBox/%E5%A4%9A%E4%BB%93.json",
@@ -7339,8 +7015,7 @@
    "free": true,
    "featured": false,
    "kind": "endpoint",
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "https://raw.githubusercontent.com/scovis/TVBox/main/R18.json",
@@ -7359,8 +7034,7 @@
    "free": true,
    "featured": false,
    "kind": "endpoint",
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "https://raw.githubusercontent.com/Dong-learn9/TVBox-zyjk/main/tvbox.json",
@@ -7379,8 +7053,7 @@
    "free": true,
    "featured": false,
    "kind": "endpoint",
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "https://raw.githubusercontent.com/jinenge/tvbox/main/tvbox.json",
@@ -7399,8 +7072,7 @@
    "free": true,
    "featured": false,
    "kind": "endpoint",
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "https://raw.githubusercontent.com/Supprise0901/TVBox_live/main/warehouse.txt",
@@ -7419,8 +7091,7 @@
    "free": true,
    "featured": false,
    "kind": "endpoint",
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "https://raw.githubusercontent.com/Supprise0901/TVBox_live/main/live.txt",
@@ -7439,8 +7110,7 @@
    "free": true,
    "featured": false,
    "kind": "endpoint",
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "https://raw.githubusercontent.com/tushen6/Tomorrow/master/tvbox.json",
@@ -7459,8 +7129,7 @@
    "free": true,
    "featured": false,
    "kind": "endpoint",
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "https://iptv-org.github.io/iptv/index.m3u",
@@ -7479,8 +7148,7 @@
    "free": true,
    "featured": false,
    "kind": "endpoint",
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u",
@@ -7499,8 +7167,7 @@
    "free": true,
    "featured": false,
    "kind": "endpoint",
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.txt",
@@ -7519,8 +7186,7 @@
    "free": true,
    "featured": false,
    "kind": "endpoint",
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "https://live.fanmingming.com/tv/m3u/ipv6.m3u",
@@ -7539,8 +7205,7 @@
    "free": true,
    "featured": false,
    "kind": "endpoint",
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u",
@@ -7559,8 +7224,7 @@
    "free": true,
    "featured": false,
    "kind": "endpoint",
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8",
@@ -7579,8 +7243,7 @@
    "free": true,
    "featured": false,
    "kind": "endpoint",
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.m3u",
@@ -7599,8 +7262,7 @@
    "free": true,
    "featured": false,
    "kind": "endpoint",
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u",
@@ -7619,8 +7281,7 @@
    "free": true,
    "featured": false,
    "kind": "endpoint",
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   },
   {
    "id": "https://m3u.ibert.me/txt/fmml_ipv6.txt",
@@ -7639,8 +7300,7 @@
    "free": true,
    "featured": false,
    "kind": "endpoint",
-   "http_code": 200,
-   "fail_streak": 0
+   "http_code": 200
   }
  ],
  "stats": {
